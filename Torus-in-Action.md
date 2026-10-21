@@ -1,4 +1,5 @@
- qemu-system-x86_64 -M q35 -m 2G -vga std -cdrom torus-aura-master.iso -boot d -serial stdio
+$ qemu-system-x86_64 -M q35 -m 2G -vga std -cdrom torus-aura-master.iso -boot d -serial stdio
+
 =========================================================
             TorusOS Sovereign Master Kernel
             Architecture: x86_64 Higher-Half
@@ -43,15 +44,15 @@ Available TorusOS Commands:
   manifold [val]        - Evaluate manifold variable at integer x
   auralink              - Verify backplane telemetry link
   studiolens [grid|stacked|spawn|workspace] - Render Tier 6 spatial workspace
-  aura                                  - Launch Aura OS Artificial Intelligence Core
-  auracad                               - Launch AuraCad Parametric CAD & Physics Suite
-  physicslab                            - Launch AuraSpring physics simulation workspace
-  office                                - Launch Sovereign Office document productivity suite
-  officecomms                           - Toggle Secure Office Comms & Interconnectivity
-  officetelemetry                       - Bridge live telemetry into Sovereign Office
-  videostudio                           - Launch StudioLens Video NLE Suite
-  audiostudio                           - Launch StudioLens Audio DAW & Mixer
-  graphicsstudio                        - Launch StudioLens Graphics & Design Canvas
+  aura                      - Launch Aura OS Artificial Intelligence Core
+  auracad                   - Launch AuraCad Parametric CAD & Physics Suite
+  physicslab                - Launch AuraSpring physics simulation workspace
+  office                    - Launch Sovereign Office document productivity suite
+  officecomms               - Toggle Secure Office Comms & Interconnectivity
+  officetelemetry           - Bridge live telemetry into Sovereign Office
+  videostudio               - Launch StudioLens Video NLE Suite
+  audiostudio               - Launch StudioLens Audio DAW & Mixer
+  graphicsstudio            - Launch StudioLens Graphics & Design Canvas
   mram                  - Test SOT-MRAM zero-latency write/read
   twinalloc [size]      - Allocate memory block via twin primes
   benchmark             - [Phase 1] Run MRAM & Twin-Prime saturation suite
@@ -60,4 +61,84 @@ Available TorusOS Commands:
   telemetry             - [Hidden] Stream enterprise diagnostics to Studio Lens
   vtx                   - [Hidden] Compile structural tensors to FlowScript IR
   clear                 - Clear terminal output
+
+> aura
+[Aura AI] Initializing Ring 0 Sovereign Intelligence Core & Neural Reasoning Engine...
+[Aura AI] Connecting to StudioLens spatial backplane and FlowScript IR...
+[Aura AI] Sovereign Neural Interface rendered successfully.
+
+> auracad
+[AuraCad] Initializing StudioLens Parametric CAD & Physics-Coupled Modeling Suite...
+[AuraCad] Linking AuraSpring structural constraints to CAD vertex mesh...
+[AuraCad] Parametric viewport, feature tree, and structural wireframe rendered.
+
+> physicslab
+[PhysicsLab] Initializing AuraSpring Advanced Simulation Lab...
+[PhysicsLab] StudioLens Physics simulation completed.
+
+> office
+> officecomms
+> audiostudio
+[AudioStudio] Initializing StudioLens DAW & Multi-Track Mixing Console...
+[AudioStudio] DAW Mixing Console rendered successfully.
+
+> graphicsstudio
+[GraphicsStudio] Initializing StudioLens Vector & Raster Design Canvas...
+[GraphicsStudio] Design Canvas rendered successfully.
+
+> phasecore
+[PhaseCore] Executing deterministic opcode cycle...
+[PhaseCore] Opcode stream dispatched -> Lowering to AuraScript...
+[AuraScript Compiler] Parsing kernel.as (C, C++, Java, JS, Python, @layer, Tokens, Springs, Clamp, Wide Color, Log Color, Motion, WFS Audio, AudioLink, Neural Upscale & Local Dimming)...
+[AuraScript Compiler] Resolving class UnifiedOSKernel & spatial layer hierarchy...
+[AuraScript Compiler] Parsing CSS Cascade Layers (@layer declaration)... Registry locked.
+[AuraScript Compiler] Lowering asynchronous stream pipes, tokens, springs, clamps, wide color, log color, motion, wfs audio, audio link, neural upscale, local dimming, & layered components into Tier 5 PsiFlow...
+[FlowScript] Compiling & executing FSI stream...
+[PhaseCore -> AuraScript] Convergence complete.
+
+> studiolens
+[Synthesizer] Duality verification: PASSED
+[StudioLens] Targeting workspace: MASTER_WORKSPACE
+[StudioLens] Rendering active studio lens workspace -> MASTER_WORKSPACE
+[Tier 6 Convergence] Workspace rendered successfully.
+[Tier 6 Convergence] Workspace rendered successfully.
+
+> benchmark
+[Phase 1] Executing automated subsystem saturation benchmark...
+[Benchmark] Starting SOT-MRAM Zero-Latency Saturation Test...
+[Benchmark] SOT-MRAM Saturation: PASSED (Zero-latency integrity verified)
+[Benchmark] Starting Twin-Prime Allocator Stress Test (Delta = 2)...
+[Benchmark] Twin-Prime Allocation Stress: PASSED (All blocks aligned & secured)
+[Phase 1] Benchmark suite completed successfully.
+
+> omni
+[OmniEnvelope] Unpacking XML sovereign state envelope...
+[OmniEnvelope] Parsing XML state structures and validating nodes...
+[OmniEnvelope] State envelope successfully ingested into AuraScript runtime.
+[OmniEnvelope] Binding state to Studio Lens workspace...
+[StudioLens] Targeting workspace: OMNI_CONVERGENCE_WORKSPACE
+[StudioLens] Rendering active studio lens workspace -> OMNI_CONVERGENCE_WORKSPACE
+[Tier 6 Convergence] Workspace rendered successfully.
+[Omni -> StudioLens] Convergence complete.
+
+> vtx
+[VTX Source] Compiling high-level structural tensor source...
+[VTX Source] Lowering structural declaration into Tier 3 FlowScript IR...
+[StudioLens] Targeting workspace: VTX_TENSOR_PIPELINE
+[StudioLens] Rendering active studio lens workspace -> VTX_TENSOR_PIPELINE
+[Tier 6 Convergence] Workspace rendered successfully.
+[VTX -> StudioLens] Tensor convergence complete.
+
+> telemetry
+[Telemetry] Dumping enterprise performance metrics...
+[EnterpriseTelemetry] Core Latency: 0.00ns (SOT-MRAM active)
+[EnterpriseTelemetry] Memory Pool Fragmentation: 0.00% (Twin-Prime Spacing Delta=2)
+[EnterpriseTelemetry] PsiFlow Tensor Pipelines: 32 Anchored, 0 Dropped
+[Telemetry] Piping metrics into AuraLink backplane...
+[Telemetry -> StudioLens] Visual metrics updated.
+
+> mram
+[SOT-MRAM] Performing zero-latency write operation...
+[SOT-MRAM] t_refi = 0 refresh latency verified: PASSED
+[SOT-MRAM] Zero-latency read/write integrity: VERIFIED
 >
