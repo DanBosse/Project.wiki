@@ -1,6 +1,6 @@
- =================================================================
+
      AURASCRIPT ULTIMATE MASTER REFERENCE & SPECIFICATION (v7)   
-=================================================================
+
 [1. CORE PARADIGM & ARCHITECTURE]
   - Multi-paradigm execution engine combining declarative UI cascades,
     symbolic tensor math, and real-time spring physics dynamics.
