@@ -1,4 +1,4 @@
-firewall
+ firewall
 [Firewall] Network boundary drop states: SECURE
 > pipeline_full
 [TorusOS] Executing Full Multi-Studio Pipeline & Stress Test...
