@@ -104,6 +104,7 @@ Writing to 'stdio:torus-aura-master.iso' completed successfully.
   reboot    - Reboot TorusOS kernel via ACPI
   shutdown    - Halt system and power down
   yield    - Trigger a manual task rotation via hook
+
 > trust_core
 [TrustCore] Running full-spectrum sovereign hardware & container attestation...
 [TrustCore] Container 0x01 (UserTerminal):    VERIFIED [Sandbox: Strict, IPC: Active]
@@ -148,6 +149,7 @@ Writing to 'stdio:torus-aura-master.iso' completed successfully.
 
 >
 > trust_core
+
 [TrustCore] Running full-spectrum sovereign hardware & container attestation...
 [TrustCore] Container 0x01 (UserTerminal):    VERIFIED [Sandbox: Strict, IPC: Active]
 [TrustCore] Container 0x02 (StudioLens):      VERIFIED [Sandbox: Strict, Telemetry: Active]
@@ -166,3 +168,4 @@ Writing to 'stdio:torus-aura-master.iso' completed successfully.
 [TrustCore] Communication Layer (LoRa Mesh & Packet Routing):  VERIFIED [Encrypted Link: OK]
 [TrustCore] Communication Layer (NetStack & Wi-Fi Bindings):   VERIFIED [Zero Boundary Leaks]
 [TrustCore] All 10 Containers & Hardware Units Successfully Attested. Absolute Zero Leakage.
+
