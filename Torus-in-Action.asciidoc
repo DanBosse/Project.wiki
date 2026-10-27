@@ -147,3 +147,22 @@ Writing to 'stdio:torus-aura-master.iso' completed successfully.
 =================================================================
 
 >
+> trust_core
+[TrustCore] Running full-spectrum sovereign hardware & container attestation...
+[TrustCore] Container 0x01 (UserTerminal):    VERIFIED [Sandbox: Strict, IPC: Active]
+[TrustCore] Container 0x02 (StudioLens):      VERIFIED [Sandbox: Strict, Telemetry: Active]
+[TrustCore] Container 0x03 (NetStack):        VERIFIED [Sandbox: Strict, Isolation: Active]
+[TrustCore] Container 0x04 (VFS Storage):     VERIFIED [Sandbox: Strict, Zero-Copy: Active]
+[TrustCore] Container 0x05 (AudioStudio):     VERIFIED [Sandbox: Strict, Real-Time: Active]
+[TrustCore] Container 0x06 (VideoStudio):     VERIFIED [Sandbox: Strict, Frame-Rate: Active]
+[TrustCore] Container 0x07 (GraphicsStudio):  VERIFIED [Sandbox: Strict, Raymarched: Active]
+[TrustCore] Container 0x08 (AuraCad):         VERIFIED [Sandbox: Strict, Parametric: Active]
+[TrustCore] Container 0x09 (OfficeSuite):     VERIFIED [Sandbox: Strict, Document: Active]
+[TrustCore] Container 0x0A (AuraEngine NPU):  VERIFIED [Sandbox: Strict, Tensor-Sync: Active]
+[TrustCore] Hardware Unit (DPU - Data Processing Unit):      VERIFIED [DMA Direct-Path: OK]
+[TrustCore] Hardware Unit (VPU - Vision Processing Unit):      VERIFIED [Shader Pipeline: Locked]
+[TrustCore] Hardware Unit (AuraPU - NPU Accelerator Core):     VERIFIED [Tensor Engine: Active]
+[TrustCore] Hardware Unit (SOT-MRAM Non-Volatile Memory):    VERIFIED [Zero-Latency Bus: OK]
+[TrustCore] Communication Layer (LoRa Mesh & Packet Routing):  VERIFIED [Encrypted Link: OK]
+[TrustCore] Communication Layer (NetStack & Wi-Fi Bindings):   VERIFIED [Zero Boundary Leaks]
+[TrustCore] All 10 Containers & Hardware Units Successfully Attested. Absolute Zero Leakage.
