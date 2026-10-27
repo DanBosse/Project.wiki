@@ -1,0 +1,149 @@
+dan@workStation-01:~/Project$ ./build.sh && qemu-system-x86_64 -cdrom torus-aura-master.iso -serial stdio
+[1/5] Cleaning stale object artifacts...
+[2/5] Assembling Bootstrap & Compiling Subsystems...
+[3/5] Linking Master Image...
+[4/5] Setting up Bootloader & ISO Directory Structure...
+[5/5] Packaging ISO with GRUB...
+xorriso 1.5.4 : RockRidge filesystem manipulator, libburnia project.
+
+Drive current: -outdev 'stdio:torus-aura-master.iso'
+Media current: stdio file, overwriteable
+Media status : is blank
+Media summary: 0 sessions, 0 data blocks, 0 data,  952g free
+Added to ISO image: directory '/'='/tmp/grub.7i4bY0'
+xorriso : UPDATE :     294 files added in 1 seconds
+Added to ISO image: directory '/'='/home/dan/Project/iso'
+xorriso : UPDATE :     299 files added in 1 seconds
+xorriso : NOTE : Copying to System Area: 512 bytes from file '/usr/lib/grub/i386-pc/boot_hybrid.img'
+ISO image produced: 2509 sectors
+Written to medium : 2509 sectors at LBA 0
+Writing to 'stdio:torus-aura-master.iso' completed successfully.
+
+
+[=========================================================]
+        TorusOS Master ISO & Kernel Built Successfully!
+[=========================================================]
+
+[TorusOS] Sovereign Kernel Booted Successfully! Type 'help' for options:
+> help
+[TorusOS Help System - Complete Subsystem Suite]
+
+=== Core & Security ===
+  trust_core    - Verify architectural attestation & ring security
+  selftest    - Verify all command registry handlers & safety
+  sandbox    - Launch Ring 3/0 secure isolation sandbox
+  security    - Check attestation profiles & vulnerability logs
+  ring_guard    - Enforce strict Ring 0 / Ring 3 memory boundaries
+  attest_root    - Generate cryptographic root of trust certificate
+  crypto_engine    - Initialize hardware-accelerated crypto coprocessor
+  audit_trail    - Dump kernel security audit and violation logs
+  kernel_lock    - Lock critical kernel pages against alteration
+  sandbox_policy    - Configure strict IPC and capability sandboxes
+
+=== StudioLens & Suites ===
+  studiolens    - Render Tier 6 spatial workspace dashboard
+  studio    - Launch StudioLens Spatial Environment
+  UserTerminal    - Launch Tier 3 secure user terminal container
+  studios    - Enumerate loaded StudioLens spatial suites
+  audiostudio    - Launch StudioLens Audio DAW & Mixer
+  graphicsstudio    - Launch StudioLens Graphics & Design Canvas
+  videostudio    - Launch StudioLens Video NLE Suite
+  office    - Launch Office document productivity suite
+  officecomms    - Toggle Secure Office Comms & Interconnectivity
+  officetelemetry    - Bridge live telemetry into Office
+
+=== Aura AI & Pipeline ===
+  aura    - Launch Aura OS Artificial Intelligence Core
+  auralink    - Verify backplane telemetry link
+  aurascript    - Compile AuraScript (default: kernel.as)
+  aurascript_dump    - Dump full AuraScript language specification
+  auratest    - Verify AuraLink cross-subsystem distribution
+  pipeline    - Run full FlowScript optimization pipeline
+  pipeline_full    - Run multi-step cross-subsystem pipeline
+  run_full_pipeline    - Execute full FlowScript optimization pipeline
+  script    - Execute active FlowScript stream
+  telemetry_dump    - Inspect Ring 0 zero-copy telemetry channels
+  jit_compile    - Execute AuraScript JIT native machine code pass
+  neural_upscale    - Run NPU neural frame upscaling filter
+
+=== Physics, Math & CAD ===
+  auracad    - Launch AuraCad Parametric CAD & Physics Suite
+  cad    - Launch AuraCad Parametric CAD & Physics Suite
+  auraspring    - Launch AuraSpring physics simulation workspace
+  physics    - Alias for physicslab workspace suite
+  physicslab    - Launch AuraSpring physics simulation workspace
+  physicstest    - Run AuraSpring physics simulation benchmark
+  manifold    - Evaluate manifold variable at integer x
+  mathhook    - Inspect initialized algebraic evaluation layers
+  pulse_manifold    - Pulse Frequency Manifold synchronization wave
+  tensor_core    - Evaluate tensor pullback across manifold geometry
+
+=== Hardware & Memory ===
+  coproc    - Query real-time hardware status metrics
+  dpu    - Query Data Processing Unit metrics
+  vpu    - Query Vision Processing Unit metrics
+  aurapu    - Query NPU Core metrics
+  mram    - Test SOT-MRAM zero-latency write/read
+  twinalloc    - Allocate memory block via twin primes
+  heapdump    - Inspect kernel heap allocation blocks
+  dashboard    - Render StudioLens live telemetry dashboard
+  metrics    - Display real-time CPU, MRAM, and NPU counters
+  status    - Show subsystem & tier metrics
+  subsystems    - Query real-time modular convergence links
+  firewall    - Query real-time rule sets and drop states
+
+=== Network & Wireless ===
+  net_status    - Display active network interfaces and IP bindings
+  lora_mesh    - Monitor LoRa mesh packet routing state
+  wireless_scan    - Scan for nearby Wi-Fi / radio access points
+  server_status    - Monitor active background network daemons
+
+=== System Utilities ===
+  help    - Display this help menu
+  clear    - Clear terminal output
+  reboot    - Reboot TorusOS kernel via ACPI
+  shutdown    - Halt system and power down
+  yield    - Trigger a manual task rotation via hook
+> trust_core
+[TrustCore] Running full-spectrum sovereign hardware & container attestation...
+[TrustCore] Container 0x01 (UserTerminal):    VERIFIED [Sandbox: Strict, IPC: Active]
+[TrustCore] Container 0x02 (StudioLens):      VERIFIED [Sandbox: Strict, Telemetry: Active]
+[TrustCore] Container 0x03 (NetStack):        VERIFIED [Sandbox: Strict, Isolation: Active]
+[TrustCore] Container 0x04 (VFS Storage):     VERIFIED [Sandbox: Strict, Zero-Copy: Active]
+[TrustCore] Container 0x05 (AudioStudio):     VERIFIED [Sandbox: Strict, Real-Time: Active]
+[TrustCore] Container 0x06 (VideoStudio):     VERIFIED [Sandbox: Strict, Frame-Rate: Active]
+[TrustCore] Container 0x07 (GraphicsStudio):  VERIFIED [Sandbox: Strict, Raymarched: Active]
+[TrustCore] Container 0x08 (AuraCad):         VERIFIED [Sandbox: Strict, Parametric: Active]
+[TrustCore] Container 0x09 (OfficeSuite):     VERIFIED [Sandbox: Strict, Document: Active]
+[TrustCore] Container 0x0A (AuraEngine NPU):  VERIFIED [Sandbox: Strict, Tensor-Sync: Active]
+[TrustCore] Hardware Unit (DPU - Data Processing Unit):      VERIFIED [DMA Direct-Path: OK]
+[TrustCore] Hardware Unit (VPU - Vision Processing Unit):      VERIFIED [Shader Pipeline: Locked]
+[TrustCore] Hardware Unit (AuraPU - NPU Accelerator Core):     VERIFIED [Tensor Engine: Active]
+[TrustCore] Hardware Unit (SOT-MRAM Non-Volatile Memory):    VERIFIED [Zero-Latency Bus: OK]
+[TrustCore] Communication Layer (LoRa Mesh & Packet Routing):  VERIFIED [Encrypted Link: OK]
+[TrustCore] Communication Layer (NetStack & Wi-Fi Bindings):   VERIFIED [Zero Boundary Leaks]
+[TrustCore] All 10 Containers & Hardware Units Successfully Attested. Absolute Zero Leakage.
+> run_full_pipeline
+[Subsystem] Executing module: run_full_pipeline -> Initialized successfully in Ring 3 Sandbox.
+> pipeline
+[Subsystem] Executing module: pipeline -> Initialized successfully in Ring 3 Sandbox.
+> dashboard
+
+=================================================================
+                  TORUS-AURA SYSTEM DASHBOARD
+=================================================================
+ [Tier 0x01] UserTerminal   : ACTIVE   [Ring 3] | IPC: Healthy
+ [Tier 0x02] StudioLens     : ACTIVE   [Ring 3] | Sync: Locked
+ [Tier 0x03] NetStack       : ACTIVE   [Ring 3] | Zero-Copy: OK
+ [Tier 0x04] VFS Storage    : ACTIVE   [Ring 3] | Buffers: 1024
+ [Tier 0x05] AudioStudio    : ACTIVE   [Ring 3] | DSP: 48kHz
+ [Tier 0x06] VideoStudio    : ACTIVE   [Ring 3] | NLE: Stream
+ [Tier 0x07] GraphicsStudio : ACTIVE   [Ring 3] | Raymarch: On
+ [Tier 0x08] AuraCad        : ACTIVE   [Ring 3] | Physics: 60Hz
+ [Tier 0x09] OfficeSuite    : ACTIVE   [Ring 3] | Doc Sandbox
+ [Tier 0x0A] AuraEngine NPU : ACTIVE   [Ring 3] | Tensor-Sync
+-----------------------------------------------------------------
+ Status: All 10 Containers Verified. Zero Boundary Leaks.
+=================================================================
+
+>
