@@ -1,5 +1,6 @@
 This is now. The system evolved again...
 
+ 
 > help
 === TorusOS / Triconjectural StudioLens CLI ===
   help            - Display this help menu
