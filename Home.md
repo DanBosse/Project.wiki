@@ -45,8 +45,7 @@ TorusOS features deeply embedded, native applications designed for development, 
 
 Five windows open and highlighted. Ready for the final Phase and make it all come together in the DeskTop
  
-![alt](url)
-
+![alt]<img width="538" height="442" alt="image" src="https://github.com/user-attachments/assets/0cb9f054-7403-4773-93e2-b48f3874e981" />
 
 
  
