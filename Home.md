@@ -43,5 +43,10 @@ TorusOS features deeply embedded, native applications designed for development, 
 * **Build Pipeline**: Modular compilation pipeline utilizing strict freestanding flags (`-ffreestanding`, `-nostdlib`, `-mno-red-zone`, `-mcmodel=kernel`) paired with automated Limine ISO generation and QEMU hardware emulation.
 * **State Continuity**: Integrated optical backplane and state continuity protocols (`AuraLink`) ensuring rapid cross-subsystem telemetry and synchronization.
 
+Five windows open and highlighted. Ready for the final Phase and make it all come together in the DeskTop
+ 
+![alt](url)
+
+
 
  
