@@ -1,3 +1,44 @@
+This is now. The system evolved again...
+
+> help
+=== TorusOS / Triconjectural StudioLens CLI ===
+  help            - Display this help menu
+  dashboard       - Render StudioLens live telemetry dashboard
+  status          - Show subsystem and vector unit status
+  aura            - Interface with the Aura Subsystem
+  verify          - Run Phase 1 state prime verification (n=17)
+  tensor          - Execute PhaseCore tensor mapping operation
+  search:data [q] - Triconjectural Data Files Search Bar
+  search:net [q]  - Triconjectural Internet Search Bar
+  search:os [q]   - Triconjectural OS State Search Bar
+
+> dashboard
+
+=================================================================
+           TorusOS StudioLens Comprehensive Telemetry Center
+=================================================================
+ [PANEL 01] SOT-MRAM Arrays (t_REFI = 0)              -> ACTIVE
+ [PANEL 02] Twin-Prime Memory Pools (delta = 2)       -> OPTIMAL
+ [PANEL 03] Optical Backplane Link (AuraLink)         -> 100Gb/s
+ [PANEL 04] Triconjectural Engine Indexer             -> SYNCED
+ [PANEL 05] Physics Studio & Auraspring RT Pipeline   -> ONLINE
+ [PANEL 06] Synthesizer Axiom Generator               -> READY
+ [PANEL 07] Spatial Compositor Window Manager         -> ACTIVE
+ [PANEL 08] VPU & Graphics/Audio Pipeline             -> ENGAGED
+ [PANEL 09] AuraScript Execution & Neural Upscale     -> STABLE
+ [PANEL 10] Ring 3 Userspace & Sandbox Isolation      -> OPERATIONAL
+-----------------------------------------------------------------
+[Enterprise Telemetry] Status: Nominal [Telemetry Active]
+=================================================================
+
+
+>This is now the main window and qemu is displaying 
+
+image:: <img width="538" height="442" alt="image" src="https://github.com/user-attachments/assets/8f1c4f27-b33d-44f5-a687-41d8720e431b" />
+image::url[<img width="538" height="442" alt="image" src="https://github.com/user-attachments/assets/b179a825-ced9-4085-8a72-ab1fb9fb9484" />]
+
+
+
 dan@workStation-01:~/Project$ ./build.sh && qemu-system-x86_64 -cdrom torus-aura-master.iso -serial stdio
 [1/5] Cleaning stale object artifacts...
 [2/5] Assembling Bootstrap & Compiling Subsystems...
