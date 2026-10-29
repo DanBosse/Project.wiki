@@ -33,9 +33,9 @@ This is now. The system evolved again...
 
 
 >This is now the main window and qemu is displaying 
+ 
+![alt]<img width="538" height="442" alt="image" src="https://github.com/user-attachments/assets/0cb9f054-7403-4773-93e2-b48f3874e981" />
 
-image:: <img width="538" height="442" alt="image" src="https://github.com/user-attachments/assets/8f1c4f27-b33d-44f5-a687-41d8720e431b" />
-image::url[<img width="538" height="442" alt="image" src="https://github.com/user-attachments/assets/b179a825-ced9-4085-8a72-ab1fb9fb9484" />]
 
 
 
