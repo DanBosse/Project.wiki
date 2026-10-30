@@ -1,8 +1,125 @@
- 
+ i think this evolution is almost over
+
+ ./build_iso.sh
+qemu-system-x86_64 -cdrom torus-aura-master.iso -m 2G -vga std -serial stdio
+[build_iso.sh] Invoking build pipeline...
+[build.sh] Invoking TorusOS build pipeline...
+[1/5] Cleaning stale object artifacts...
+[2/5] Assembling Bootstrap...
+[3/5] Compiling Core Subsystems & Drivers...
+[4/5] Linking Master Image with -n (nmagic)...
+[5/5] Setting up Bootloader & Packaging ISO...
+
+=========================================================
+        TorusOS Master ISO & Kernel Built Successfully!
+=========================================================
+[build_iso.sh] ISO ready.
+torus-aura> help
+
+=========================================================
+              TORUS-AURA SYSTEM DASHBOARD
+=========================================================
+  System Status : ACTIVE / HARDENED (Rolling Secret Active)
+  Subsystems    : [NET] [CLI] [SECURITY] [NP-HANDSHAKE] [FIREWALL]
+---------------------------------------------------------
+  Available System Commands:
+    firewall                - View Ring 0 hardened firewall metrics
+    trustreg                - Inspect Trust Core Registry status
+    containers              - Display isolated container trust states
+    container <cmd> <name>  - Manage containers (start|stop|verify|inspect|enable|disable|quarantine|restore)
+    syslog clear            - Clear and truncate sys.log contents
+    ls                      - List virtual file system directory contents
+    cat <f>                 - View contents of a virtual system file
+    touch <f>               - Create a new empty virtual file
+    write <f>               - Write text into a virtual file
+    rm <file>               - Delete a virtual system file
+    vfs_reset               - Restore VFS to factory default files
+    vfs_export              - Export all VFS files to serial console
+    np_flood                - Run Hardened SYN Flood Test (10,000 packets)
+    heaptest                - Allocate & free dynamic memory blocks
+    ps                      - Display active kernel processes & threads
+    meminfo                 - Inspect physical memory & heap allocation
+    stats                   - Display subsystem performance metrics
+    netstat                 - Show network and security connection stats
+    dmesg                   - Display kernel boot ring buffer logs
+    uptime                  - Show system uptime and stability status
+    version                 - Display TorusOS build & kernel version
+    clear                   - Clear terminal screen buffer
+    help                    - Display System Dashboard (Alias: 'dashboard')
+=========================================================
+
+torus-aura> firewall
+
+=========================================================
+            TORUS-OS RING 0 HARDENED FIREWALL
+=========================================================
+  Rolling Nonce Secret : 0x9D8FCD69 (Rotates every 64s)
+  Anti-Replay Window   : ACTIVE (64s Time Bucket)
+  Token Rate Limiter   : 100/100 Tokens Available
+  Container Net Rules  : Enforced against Container Bitmasks
+=========================================================
+
+torus-aura> firewall --verbose
+Unknown command: 'firewall --verbose'. Type 'help' for available commands.
+torus-aura> np_flood
+
+[FIREWALL] Initiating Hardened SYN Flood Simulation (10,000 packets)...
+[FIREWALL] Testing Time-Windowed Rolling Nonce Validation...
+[FIREWALL] Simulation Finished Successfully!
+[FIREWALL] Total Processed : 10,000 packets
+[FIREWALL] Authenticated    : 1,000 packets
+[FIREWALL] Dropped Spoofs   : 9,000 packets
+[FIREWALL] Ring 0 Status    : 100% Secure (Zero Leaks)
+
+torus-aura> netstat
+
+--- TorusOS Network & Security Statistics ---
+  Active Interfaces : lo0 (Loopback), eth0 (Virtual)
+  SYN Flood Defense : Active (Rolling Secrets & Rate Limiters)
+  Total Handshakes  : 10,000 processed in last stress-test
+  Drop/Auth Ratio   : 90% Blocked, 10% Authenticated
+---------------------------------------------
+
+torus-aura> trustreg
+
+=========================================================
+           TORUS-OS TRUST CORE REGISTRY (TCORE)
+=========================================================
+  Registry Lock State: [LOCKED / READ-ONLY]
+---------------------------------------------------------
+  [PCR-00] Root Bootloader Integrity : 0x7E3F9B2C [VERIFIED]
+  [PCR-01] Kernel Text Segment Hash  : 0xB4D1A89F [VERIFIED]
+  [PCR-02] NP-Handshake Secret Key   : 0xA3F57B91 [LOCKED]
+  [PCR-03] Virtual File System (VFS) : 0x5C2E8104 [SECURE]
+---------------------------------------------------------
+  Container Trust Status
+---------------------------------------------------------
+  PhysicsLab             : VERIFIED (v1.2)
+  GraphicsStudio                 : TRUSTED (v2.0)
+  AudioStudio            : RESTRICTED (v0.1)
+  VideoStudio            : QUARANTINED (v1.0)
+  AuraAI                 : VERIFIED (v2.4)
+---------------------------------------------------------
+  Global Integrity State: GREEN (Zero Tampering Detected)
+=========================================================
+
+torus-aura> containers
+
+---------------------------------------------------------
+  Container Trust & Runtime Status
+---------------------------------------------------------
+  [0x81] PhysicsLab (v1.2) Run:YES -> VERIFIED
+  [0x82] GraphicsStudio (v2.0) Run:YES -> TRUSTED
+  [0x83] AudioStudio (v0.1) Run:NO  -> RESTRICTED
+  [0x84] VideoStudio (v1.0) Run:NO  -> QUARANTINED
+  [0x85] AuraAI (v2.4) Run:YES -> VERIFIED
+---------------------------------------------------------
+
+torus-aura>
 
 
 
-This is now. The system evolved again...
+This was now. The system evolved again...
 
  
 > help
