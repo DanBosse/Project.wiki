@@ -1,3 +1,7 @@
+ 
+
+
+
 This is now. The system evolved again...
 
  
@@ -15,7 +19,7 @@ This is now. The system evolved again...
 
 > dashboard
 
-=================================================================
+ 
            TorusOS StudioLens Comprehensive Telemetry Center
 =================================================================
  [PANEL 01] SOT-MRAM Arrays (t_REFI = 0)              -> ACTIVE
@@ -210,4 +214,140 @@ Writing to 'stdio:torus-aura-master.iso' completed successfully.
 [TrustCore] Communication Layer (LoRa Mesh & Packet Routing):  VERIFIED [Encrypted Link: OK]
 [TrustCore] Communication Layer (NetStack & Wi-Fi Bindings):   VERIFIED [Zero Boundary Leaks]
 [TrustCore] All 10 Containers & Hardware Units Successfully Attested. Absolute Zero Leakage.
+
+
+dan@workStation-01:~/Project$ ./build_iso.sh
+qemu-system-x86_64 -cdrom torus-aura-master.iso -m 2G -vga std -serial stdio
+[build_iso.sh] Invoking build pipeline...
+[1/5] Cleaning stale object artifacts...
+[2/5] Assembling Bootstrap & Compiling Subsystems...
+[3/5] Linking Master Image...
+[4/5] Setting up Bootloader & ISO Directory Structure...
+[5/5] Packaging ISO with GRUB...
+xorriso 1.5.4 : RockRidge filesystem manipulator, libburnia project.
+
+Drive current: -outdev 'stdio:torus-aura-master.iso'
+Media current: stdio file, overwriteable
+Media status : is blank
+Media summary: 0 sessions, 0 data blocks, 0 data,  951g free
+Added to ISO image: directory '/'='/tmp/grub.4ulJ5L'
+xorriso : UPDATE :     294 files added in 1 seconds
+Added to ISO image: directory '/'='/home/dan/Project/iso'
+xorriso : UPDATE :     299 files added in 1 seconds
+xorriso : NOTE : Copying to System Area: 512 bytes from file '/usr/lib/grub/i386-pc/boot_hybrid.img'
+xorriso : UPDATE :  79.51% done
+ISO image produced: 2508 sectors
+Written to medium : 2508 sectors at LBA 0
+Writing to 'stdio:torus-aura-master.iso' completed successfully.
+
+
+[=========================================================]
+        TorusOS Master ISO & Kernel Built Successfully!
+[=========================================================]
+[build_iso.sh] ISO ready.
+torus-aura> help
+
+=========================================================
+              TORUS-AURA SYSTEM DASHBOARD
+=========================================================
+  System Status : ACTIVE / SECURE (Crypto Nonce Active)
+  Subsystems    : [NET] [CLI] [SECURITY] [NP-HANDSHAKE] [VFS]
+---------------------------------------------------------
+  Available System Commands:
+    ls        - List virtual file system directory contents
+    cat <f>   - View contents of a virtual system file
+    touch <f> - Create a new empty virtual file
+    write <f> - Write text into a virtual file
+    rm <file> - Delete a virtual system file
+    vfs_reset - Restore VFS to factory default files
+    vfs_export- Export all VFS files to serial console
+    np_flood  - Run High-Speed SYN Flood Test (10,000 packets)
+    heaptest  - Allocate & free dynamic memory blocks
+    ps        - Display active kernel processes & threads
+    meminfo   - Inspect physical memory & heap allocation
+    stats     - Display subsystem performance metrics
+    netstat   - Show network and security connection stats
+    dmesg     - Display kernel boot ring buffer logs
+    uptime    - Show system uptime and stability status
+    version   - Display TorusOS build & kernel version
+    clear     - Clear terminal screen buffer
+    help      - Display System Dashboard (Alias: 'dashboard')
+=========================================================
+
+torus-aura> vfs_export
+
+=========================================================
+              TORUS-OS VFS EXPORT BACKUP
+=========================================================
+[FILE] Name: config.cfg
+[FILE] Content:
+kernel_name=TorusOS
+version=1.0.4-master
+defense_mode=crypto_nonce
+max_connections=10000
+---------------------------------------------------------
+[FILE] Name: sys.log
+[FILE] Content:
+[0.000000] Multiboot2 boot loader verified.
+[0.042100] GDT and IDT tables loaded.
+---------------------------------------------------------
+[FILE] Name: keys.db
+[FILE] Content:
+[RESTRICTED] Master Server Secret: 0xA3F57B91
+---------------------------------------------------------
+Export Complete. Total Active Files Exported: 3
+=========================================================
+
+torus-aura> heaptest
+
+[HEAP-TEST] Initializing dynamic allocation stress test...
+[HEAP-TEST] Allocating Block 1 (Size: 64 bytes)  -> Address: 0xC0001000 ... [OK]
+[HEAP-TEST] Allocating Block 2 (Size: 256 bytes) -> Address: 0xC0001040 ... [OK]
+[HEAP-TEST] Allocating Block 3 (Size: 1024 bytes)-> Address: 0xC0001140 ... [OK]
+[HEAP-TEST] Writing test patterns and verifying data integrity...
+[HEAP-TEST] Data verification passed across all blocks.
+[HEAP-TEST] Freeing Block 1 ... [SUCCESS]
+[HEAP-TEST] Freeing Block 2 ... [SUCCESS]
+[HEAP-TEST] Freeing Block 3 ... [SUCCESS]
+[HEAP-TEST] Heap Test Complete: 0 bytes leaked. Memory pool pristine.
+
+torus-aura> ps
+
+PID   STATE   CPU%%   MEM(KB)   NAME
+----------------------------------------
+  0   RUN      0.0     1024    [kernel-core]
+  1   RUN      0.1      512    [net-subsystem]
+  2   IDLE     0.0      256    [security-monitor]
+  3   RUN      0.4      384    torus-aura-shell
+----------------------------------------
+Total active kernel threads: 4
+
+torus-aura> netstat
+
+--- TorusOS Network & Security Statistics ---
+  Active Interfaces : lo0 (Loopback), eth0 (Virtual)
+  SYN Flood Defense : Active (Cryptographic Nonce Cookies)
+  Total Handshakes  : 10,000 processed in last stress-test
+  Drop/Auth Ratio   : 90% Blocked, 10% Authenticated
+---------------------------------------------
+
+torus-aura> dmesg
+
+[0.000000] TorusOS Bootloader Initialized (Multiboot2)
+[0.042100] GDT and IDT Loaded Successfully
+[0.120500] Paging Enabled: 2MB Huge Pages Active
+[0.450000] Initializing Serial Console (COM1 @ 9600 baud)
+[0.890100] NP-Handshake Security Engine Online (Crypto Key: 0xA3F57B91)
+[1.025000] TorusOS Shell Ready & Stable.
+
+torus-aura> np_flood
+
+[SECURITY] Initiating High-Performance SYN Flood Simulation (10,000 packets)...
+[SECURITY] Simulation Finished Successfully!
+[SECURITY] Total Processed : 10,000 packets
+[SECURITY] Authenticated    : 1,000 packets
+[SECURITY] Dropped Spoofs   : 9,000 packets
+[SECURITY] Kernel Status    : 100% Stable (Zero Memory Leaks)
+
+torus-aura>
 
