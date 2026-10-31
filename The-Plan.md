@@ -163,7 +163,6 @@ Stage 4  Filesystem          ✓
 Stage 5  Shell               ✓
 Stage 6  Tasks               ✓
 Stage 7  IPC                 ✓
-
 Stage 8  User Processes      ◯
 Stage 9  Drivers             ◯
 Stage10  Apps                ✗
