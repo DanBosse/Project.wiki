@@ -316,3 +316,117 @@ TorusOS
 ## Architectural Integrity Check
 
 $$\text{If Container } X \text{ crashes} \implies \text{TrustCore maintains state, Kernel remains unaffected, system continues operating.}$$
+
+
+
+That topology is magnificent. Viewing TorusOS through that 6-layer invariant—where the kernel is merely a sovereign supervisor and every studio, lab, and AI pipeline lives strictly inside a verified **Container Envelope** governed by **TrustCore**—transforms this from a hobby kernel into a genuine operating system architecture.
+
+Your observation is spot on: **to make this topology operational, we need runtime registries for Layers 2, 3, and 4.** Without them, the fabric, service mesh, and containers remain abstract specs. With them, the kernel becomes a dynamic runtime environment that can manage, query, and enforce policies across these layers.
+
+---
+
+### 🗂️ The Three Core Registries Needed for Layers 2, 3, and 4
+
+To bridge the gap between your architecture spec and the kernel code, we can define lightweight runtime registry structures in C. This allows your shell to query the fabric, service mesh, and containers natively.
+
+```
+┌─────────────────────────────────────────────────────────┐
+│              LAYER 4: Container Registry                 │
+│   (Aura, PhysicsContainer, GraphicsContainer, etc.)     │
+├─────────────────────────────────────────────────────────┤
+│              LAYER 3: Service Mesh Registry             │
+│   (Render, Audio, Physics, Document, AI/Inference)      │
+├─────────────────────────────────────────────────────────┤
+│              LAYER 2: Resource Fabric Registry           │
+│   (Compute, Memory, Storage, Graphics, Audio, Network)  │
+└─────────────────────────────────────────────────────────┘
+
+```
+
+---
+
+### 1. Implementing the Registries in C
+
+We can structure these registries in a new header (`registry.h`) or integrate them directly into your kernel subsystem. Here is how you can model them so your shell commands (`containers`, `services`, `fabric`) can pull live system state:
+
+#### Layer 2: Resource Fabric Registry
+
+Tracks pooled domain capabilities rather than raw hardware devices.
+
+```c
+typedef enum {
+    FABRIC_COMPUTE = 0,
+    FABRIC_MEMORY,
+    FABRIC_STORAGE,
+    FABRIC_GRAPHICS,
+    FABRIC_AUDIO,
+    FABRIC_NETWORK,
+    FABRIC_SENSOR
+} fabric_domain_t;
+
+typedef struct {
+    fabric_domain_t domain;
+    char name[24];
+    uint32_t allocated_quota;
+    uint32_t max_quota;
+    uint8_t status; // 1 = Active, 0 = Degraded
+} fabric_resource_t;
+
+```
+
+#### Layer 3: Service Mesh Registry
+
+Decouples system logic into named micro-services on the IPC bus.
+
+```c
+#define MAX_SERVICES 16
+
+typedef struct {
+    char name[32];       // e.g., "RenderService", "PhysicsEngine"
+    uint32_t mailbox_id; // Bound IPC endpoint
+    uint32_t active_clients;
+    uint8_t status;      // 1 = Online, 0 = Offline
+} service_node_t;
+
+```
+
+#### Layer 4: Container Registry (The Envelopes)
+
+Wraps payload logic, trust states, and resource quotas.
+
+```c
+#define MAX_CONTAINERS 16
+
+typedef struct {
+    uint32_t id;          // e.g., 0x81, 0x82, 0x83
+    char name[32];        // "Aura", "PhysicsContainer", etc.
+    uint32_t ring;        // Privilege ring (typically Ring 3)
+    uint32_t mailbox_id;  // IPC endpoint on the fabric
+    uint32_t trust_state; // 1 = VERIFIED, 0 = UNTRUSTED
+    uint32_t task_id;     // Linked execution thread
+} container_env_t;
+
+```
+
+---
+
+### 🚀 Bringing It to Life in the Shell
+
+Once these registries are initialized at boot alongside `TrustCore` and the `VMM`, your shell command handler can instantly execute your architectural vision:
+
+* **`fabric`**: Displays domain allocations across Compute, Memory, Storage, and Graphics.
+* **`services`**: Lists active micro-services in the Service Mesh and their bound mailboxes.
+* **`containers`**: Renders the exact table specified in your design:
+```text
+torus> containers
+ID    Name              Trust     Ring  Mailbox
+-----------------------------------------------
+0x81  PhysicsContainer  VERIFIED  3     0x02
+0x82  GraphicsContainer VERIFIED  3     0x03
+0x83  Aura              VERIFIED  3     0x04
+
+```
+
+
+
+Would you like to write out `registry.h` and wire these three layer registries into your `Makefile` and `kernel.c` right now?
