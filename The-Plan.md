@@ -154,3 +154,18 @@ To maximize momentum, tackle the roadmap in this order:
 2. **Real Scheduler & CPU% Tracking** (The core technical bottleneck).
 3. **Trust Registry & `containers**` (Establishes the unique TorusOS platform identity).
 4. **Ring-3 Isolation** (The ultimate architectural leap).
+
+Stage 0  Boot                ✓
+Stage 1  Kernel              ✓
+Stage 2  Memory              ✓
+Stage 3  Hardware            ✓
+Stage 4  Filesystem          ✓
+Stage 5  Shell               ✓
+Stage 6  Tasks               ✓
+Stage 7  IPC                 ✓
+
+Stage 8  User Processes      ◯
+Stage 9  Drivers             ◯
+Stage10  Apps                ✗
+Stage11  Self Hosting        ✗
+Stage12  OS Identity         Emerging
