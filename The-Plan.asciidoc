@@ -1,0 +1,344 @@
+Here is the master architectural plan for **TorusOS**, structuring your vision into a sequential, milestone-driven roadmap to transform your kernel into an independent operating system platform.
+
+---
+
+## 🗺️ TorusOS Master Execution Plan
+
+### Phase 1: Real Task Scheduling & Lifecycle
+
+*Transition task records into active, independently scheduled execution units.*
+
+* **Core APIs**: Implement `task_create()`, `task_sleep()`, `task_wake()`, `task_exit()`, and `schedule()`.
+* **Objective**: Connect the PIT timer and assembly context switching (`switch_to`) so tasks actively yield and share CPU time.
+* **Target Output**: Dynamic CPU utilization tracking in the process list.
+```text
+torus> ps
+PID   Name        CPU%
+----------------------
+1     Shell       12
+2     IPCDaemon    3
+3     TrustCore   85
+
+```
+
+
+
+---
+
+### Phase 2: The IPC Service Bus
+
+*Move from numeric mailbox routing to named service resolution.*
+
+* **Core APIs**: Implement name-to-mailbox lookups so processes address system services directly.
+* **Objective**: Enable message routing via service identities rather than raw IDs (e.g., routing traffic to `TrustCore` instead of mailbox `0x02`).
+* **Architecture Flow**: `Shell` $\rightarrow$ `IPC Bus` $\rightarrow$ `Named Service`
+
+---
+
+### Phase 3: The Trust Registry
+
+*Make your TrustCore architecture fully operational and visible.*
+
+* **Core Commands**: `trustreg`, `container <name>`
+* **Objective**: Allow the kernel and user spaces to query verification states, cryptographic signatures, or privilege rings for active system modules.
+* **Target Output**:
+```text
+torus> container Aura
+Name      : Aura
+ID        : 0x83
+Version   : 1.0
+Ring      : 3
+Trust     : VERIFIED
+Mailbox   : 0x03
+
+```
+
+
+
+---
+
+### Phase 4: Functional TarFS Filesystem
+
+*Bring your mounted archive to life with interactive file exploration.*
+
+* **Core Commands**: `ls`, `cat <filename>`
+* **Objective**: Parse the TarFS header structures to let users browse and read configuration files or documentation directly from the shell.
+* **Target Output**:
+```text
+torus> ls
+readme.txt
+system.cfg
+boot.log
+torus> cat readme.txt
+Welcome to TorusOS v0.1 platform architecture.
+
+```
+
+
+
+---
+
+### Phase 5: Advanced Memory & Heap Diagnostics
+
+*Expose deep resource metrics to streamline kernel debugging.*
+
+* **Core Commands**: `meminfo`, `heapstat`
+* **Objective**: Track allocator health, active block counts, and fragmentation in real-time.
+* **Target Output**:
+```text
+torus> heapstat
+Allocations : 78
+Frees       : 75
+Leaks       : 3
+
+```
+
+
+
+---
+
+### Phase 6: Ring-3 Containers
+
+*Establish the distinctive architectural identity of TorusOS.*
+
+* **Core Components**: Lightweight container processes (`PhysicsLab`, `GraphicsStudio`, `Aura`) bound to isolated mailboxes, tasks, and trust credentials.
+* **Core Commands**: `containers`
+* **Target Output**:
+```text
+torus> containers
+ID    Name
+--------------------
+0x81  PhysicsLab
+0x82  GraphicsStudio
+0x83  Aura
+
+```
+
+
+
+---
+
+### Phase 7: Kernel Event Logging
+
+*Maintain an in-memory chronological record of system initialization and runtime events.*
+
+* **Core Commands**: `logs`
+* **Objective**: Capture boot stages, subsystem initializations, and error states for diagnostic convenience.
+* **Target Output**:
+```text
+torus> logs
+[00:00:01] VMM Initialized
+[00:00:01] TarFS Mounted
+[00:00:02] IPC Initialized
+[00:00:02] TrustCore Started
+
+```
+
+
+
+---
+
+### Phase 8: True User Mode Isolation (Ring 0 / Ring 3 Split)
+
+*The final major architectural boundary.*
+
+* **Objective**: Segregate kernel execution space (Ring 0) from container application space (Ring 3) using protected page tables, privilege levels, and system call gates (`int 0x80` or `sysenter`).
+
+---
+
+## 🎯 Recommended Immediate Sprint
+
+To maximize momentum, tackle the roadmap in this order:
+
+1. **TarFS `ls` & `cat**` (Quick win: makes the OS feel instantly alive).
+2. **Real Scheduler & CPU% Tracking** (The core technical bottleneck).
+3. **Trust Registry & `containers**` (Establishes the unique TorusOS platform identity).
+4. **Ring-3 Isolation** (The ultimate architectural leap).
+
+Stage 0  Boot                ✓
+Stage 1  Kernel              ✓
+Stage 2  Memory              ✓
+Stage 3  Hardware            ✓
+Stage 4  Filesystem          ✓
+Stage 5  Shell               ✓
+Stage 6  Tasks               ✓
+Stage 7  IPC                 ✓
+Stage 8  User Processes      ◯
+Stage 9  Drivers             ◯
+Stage10  Apps                ✗
+Stage11  Self Hosting        ✗
+Stage12  OS Identity         Emerging
+ 
+Here is a clear, polished, and systematically restructured architectural specification for TorusOS based on your structural rational design.
+
+---
+
+# TorusOS: Structural Rational Architecture
+
+## Executive Summary
+
+TorusOS transitions from an application-centric layout to an **invariant-driven operating system architecture**. Applications are treated as emergent payloads rather than structural foundations. The system architecture is built around fundamental abstractions that do not change when user-level software changes.
+
+**Summary Paradigm:**
+
+* **Trust-Centric:** Trust precedes execution.
+* **Container-Native:** Isolation and units of work are bounded by design.
+* **Service-Oriented:** System capabilities interact strictly via standard messaging interfaces.
+* **Workspace-Composed:** User interface elements arrange underlying services rather than housing domain logic.
+
+---
+
+## The Core Distinction: Structural vs. Emergent
+
+To evaluate architectural relevance, apply the **Structural Rational Test**:
+
+> **Test:** *If a component is removed tomorrow, does the underlying system architecture remain stable and functional?*
+> * If **Yes** $\rightarrow$ **Emergent (Payload)** (e.g., `AudioStudio`, `OfficeSuite`, `GraphicsStudio`).
+> * If **No** $\rightarrow$ **Structural (Invariant)** (e.g., `TrustCore`, `IPC`, `Resource Fabric`).
+> 
+> 
+
+By demoting domain-specific software to simple payload applications, the primary system nouns become:
+
+
+$$\text{Trust} \longrightarrow \text{Kernel} \longrightarrow \text{Resource} \longrightarrow \text{Service} \longrightarrow \text{Container} \longrightarrow \text{Workspace}$$
+
+---
+
+## Architectural Hierarchy
+
+```
+TorusOS System Topology
+│
+├── Layer 0: Trust Layer (TrustCore)
+├── Layer 1: Kernel Layer (Torus Kernel)
+├── Layer 2: Resource Fabric
+├── Layer 3: Service Mesh
+├── Layer 4: Container Layer
+└── Layer 5: Workspace Layer (StudioLens)
+
+```
+
+---
+
+### Layer 0: Trust Layer
+
+The foundational authority of the system. Execution is impossible without explicit approval from `TrustCore`.
+
+* **Primary Component:** `TrustCore`
+* **Responsibilities:** Attestation, Identity, Integrity Verification, Capabilities, Security Policy, Audit Logging.
+* **Control Flow:**
+
+$$\text{TrustCore} \longrightarrow \text{Capability Token} \longrightarrow \text{Execution Approval}$$
+
+
+
+### Layer 1: Kernel Layer
+
+The sovereign hardware abstraction core. Enforces memory boundary isolation, process scheduling, and communication pipelines.
+
+* **Primary Component:** `Torus Kernel`
+* **Responsibilities:** Memory Management, Process Scheduler, Interrupt Handling, IPC Routing, Virtual File System (VFS), Device Drivers.
+* **Control Flow:**
+
+$$\text{TrustCore} \longrightarrow \text{Kernel Core}$$
+
+
+
+*(No higher layer may bypass kernel validation or directly manipulate hardware mechanisms).*
+
+### Layer 2: Resource Fabric
+
+Replaces individual application-level hardware claims with unified system resource domains. System services consume abstract hardware primitives managed by resource fabrics.
+
+| Fabric Domain | Responsibility |
+| --- | --- |
+| **Compute Fabric** | Dynamic CPU allocation and thread execution boundaries |
+| **Memory Fabric** | Spatial memory isolation and pooled heap capabilities |
+| **Storage Fabric** | Block and object-level persistence interfaces |
+| **Graphics Fabric** | GPU acceleration, frame buffers, and hardware pipelines |
+| **Audio Fabric** | Low-latency audio stream routing and buffer management |
+| **Network Fabric** | Socket abstractions and network traffic policy |
+| **Sensor Fabric** | Hardware telemetry and peripheral signal input |
+
+### Layer 3: Service Mesh
+
+Converts monolithic programs into modular, decoupled micro-services. Services communicate strictly via inter-process communication (IPC) and cannot access kernel structures directly.
+
+* **Decoupling Strategy:**
+* `AudioStudio` $\longrightarrow$ **Audio Service**
+* `GraphicsStudio` $\longrightarrow$ **Rendering Service**
+* `OfficeSuite` $\longrightarrow$ **Document Service**
+* `AuraAI` $\longrightarrow$ **AI / Inference Service**
+
+
+* **Interaction Rules:**
+
+$$\text{Service A} \longrightarrow \text{Kernel IPC} \longrightarrow \text{Service B}$$
+
+
+$$\text{Service} \centernot\longrightarrow \text{Direct Kernel Access}$$
+
+
+
+### Layer 4: Container Layer
+
+The primary execution unit for software inside TorusOS. Rather than traditional process binaries, payloads run within sealed containers containing clear capabilities and resource limits.
+
+* **Container Envelope State:**
+* **Identity:** Unique cryptographic ID (e.g., `Container 0x81`)
+* **Capabilities:** Explicitly allowed system operations
+* **IPC Endpoints:** Permitted communication channels
+* **Trust State:** Active clearance level validated by `TrustCore`
+* **Resource Limits:** Upper bounds on Fabric usage
+
+
+
+### Layer 5: Workspace Layer
+
+The user interface layer. It carries zero application logic and serves purely to compose visual primitives for underlying service containers.
+
+* **Primary Component:** `StudioLens`
+* **Purpose:** Visual composition, windowing layout, service routing, and user interaction orchestration.
+
+---
+
+## Architectural Breakdown
+
+```
+TorusOS
+│
+├── Trust Layer
+│   └── TrustCore (Attestation, Integrity, Policy)
+│
+├── Kernel Layer
+│   ├── Scheduler
+│   ├── Memory Manager
+│   ├── Virtual File System (VFS)
+│   └── IPC Engine
+│
+├── Resource Fabric
+│   ├── Compute
+│   ├── Memory
+│   ├── Storage
+│   ├── Graphics
+│   ├── Audio
+│   └── Network
+│
+├── Service Mesh
+│   ├── Physics Service
+│   ├── Render Service
+│   ├── Audio Service
+│   ├── Document Service
+│   └── AI Service
+│
+├── Container Layer
+│   ├── Physics Container
+│   ├── Media Container
+│   ├── Office Container
+│   └── AI Container
+│
+└── Workspace Layer
+    └── StudioLens (Visual Composition UI)
+
+```
