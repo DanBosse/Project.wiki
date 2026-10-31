@@ -1,3 +1,315 @@
+```text
+Drive current: -outdev 'stdio:torus.iso'
+Media current: stdio file, overwriteable
+Media status : is blank
+Media summary: 0 sessions, 0 data blocks, 0 data,  951g free
+Added to ISO image: directory '/'='/tmp/grub.e3UJSD'
+xorriso : UPDATE :      294 files added in 1 seconds
+Added to ISO image: directory '/'='/home/dan/Project/iso'
+xorriso : UPDATE :      298 files added in 1 seconds
+xorriso : NOTE : Copying to System Area: 512 bytes from file '/usr/lib/grub/i386-pc/boot_hybrid.img'
+ISO image produced: 2545 sectors
+Written to medium : 2545 sectors at LBA 0
+Writing to 'stdio:torus.iso' completed successfully.
+
+qemu-system-x86_64 -cdrom torus.iso -serial stdio -smp 4
+[Layer 1] VMM Page Tables & Per-Process Isolation initialized.
+[Heap] Kernel heap initialized at 0x00300000 (1 MB).
+[Layer 5] Writable RamFS File System initialized.
+[Layer 2] Virtual Block Storage initialized (64 blocks x 512B).
+[Layer 3] Virtual Socket & Mesh Binding initialized.
+[Layer 4] TarFS ELF32 Executable Parser & Loader initialized.
+[Layer 4] Ring-3 User-Space ELF Execution Engine initialized.
+[Layer 1] PS/2 Keyboard IRQ1 Controller initialized.
+[Layer 6] StudioLens VESA Graphical Framebuffer initialized (800x600x32bpp ready).
+[Layer 6] PS/2 Mouse IRQ12 Controller & Position Tracker initialized.
+[Layer 1] PIT Timer initialized at 100Hz (Preemptive Tick).
+[Layer 2] PCI Bus Enumeration Controller initialized.
+[Layer 2] AHCI Bare-Metal SATA Storage Controller initialized.
+[Layer 3] Full TCP/IP Network Stack & ARP Cache initialized.
+[Layer 1] Symmetric Multiprocessing (SMP) & APIC Bootstrapper initialized.
+[Layer 0] Capabilities-Based Access Control (Caps/ACL) initialized.
+[Layer 2] Dynamic Kernel Module & Driver Hot-Plug Subsystem initialized.
+[Layer 1] Real-Time Performance Profiler & Kernel Telemetry initialized.
+[Layer 5] Virtual ProcFS & SysFS Telemetry Bridge initialized.
+[Layer 4] POSIX System Call Compatibility Layer initialized.
+[Layer 1] Virtual Memory Swapping & Demand Paging Engine initialized.
+[Layer 1] Hardware-Assisted Hypervisor & Guest VM Engine initialized.
+[Layer 3] Distributed Consensus & Node Clustering Engine initialized.
+[Layer 3] Distributed File System & Replicated Block Store initialized.
+[Layer 5] Container Orchestration & Pod Mesh Scheduler initialized.
+[Layer 3] Distributed Service Mesh & mTLS Enclave initialized.
+[Layer 4] Live Workload Migration & High Availability Failover initialized.
+[Layer 2] eBPF In-Kernel Programmability & Safety Verifier initialized.
+[Layer 1] Autonomous Kernel Self-Healing & AuraAI initialized.
+[Layer 0] Hardware Security Module & TPM 2.0 Subsystem initialized.
+[Layer 3] Distributed Lock Manager & Transaction Coordinator initialized.
+[Layer 3] Distributed Secret Management & Encrypted Vault initialized.
+[Layer 3] Global Anycast DNS & Edge Ingress Routing initialized.
+[Layer 5] Distributed Telemetry & OpenTelemetry Mesh initialized.
+[Layer 3] Distributed Edge CDN & Dynamic Caching Proxy initialized.
+[Layer 0] Zero-Trust Network Access (ZTNA) & SDP initialized.
+[Layer 1] Autonomous Chaos Engineering & Resilience Engine initialized.
+[Layer 4] Distributed WebAssembly Edge Sandbox Runtime initialized.
+[Layer 3] Autonomous Multi-Region Federation & Global Traffic Director initialized.
+[Layer 0] Post-Quantum Cryptography & Lattice-Based Trust initialized.
+[Layer 0] Immutable Cryptographic Audit Ledger & Compliance initialized.
+[Layer 4] Heterogeneous AI Accelerator & NPU Virtualization initialized.
+[Layer 2] Real-Time Differential Snapshot & State Rollback initialized.
+[Layer 2] Autonomous Predictive Autoscaling & Resource Optimization initialized.
+[Layer 0] Distributed Confidential Computing Enclaves initialized.
+[Layer 3] Software-Defined Networking (SDN) & Virtual Switch initialized.
+[Layer 0] AI-Driven Cognitive Anomaly Detection & Threat Hunting initialized.
+[Layer 1] Autonomous Kernel Self-Patching & Live Hot-Patching initialized.
+[Layer 3] Zero-Copy RDMA & Fabric Transport initialized.
+[Layer 0] Continuous Formal Verification & Proof-Carrying Code initialized.
+[Layer 6] GPU-Accelerated Real-Time Raytracing Compositor initialized.
+[Layer 2] Autonomous Intent-Based Infrastructure Orchestrator initialized.
+[Layer 0] Zero-Knowledge Proof (ZKP) Confidentiality Subsystem initialized.
+[Layer 3] Quantum-Resistant Distributed Key-Value Store initialized.
+[Layer 2] Autonomous AI Fleet Telemetry & Swarm Intelligence initialized.
+[Layer 1] Autonomous AI Self-Optimizing Memory Allocator & GC initialized.
+[Layer 0] Secure Multi-Party Computation (SMPC) Subsystem initialized.
+[Layer 2] Autonomous AI Distributed Neural Inference Mesh initialized.
+[Layer 0] Fully Homomorphic Encryption (GGV & CKKS) initialized.
+[Layer 3] Conflict-Free Replicated Data Types (CRDT) Fabric initialized.
+[Layer 3] Distributed Stateful Event Stream Processing initialized.
+[Layer 3] Distributed Raft Consensus & Replication initialized.
+[Layer 3] Distributed Vector Clock & Causality Tracker initialized.
+[Layer 1] Distributed Deterministic Replay & Time-Travel Debugger initialized.
+[Layer 3] Distributed Saga Transaction Coordinator initialized.
+[Layer 3] Distributed Gossip Protocol & Epidemic Dissemination initialized.
+[Layer 3] Distributed Paxos Consensus & Leader Election initialized.
+[Layer 3] Kernel Distributed Snapshot Engine initialized.
+[Layer 3] Byzantine Fault Tolerance (PBFT) Engine initialized.
+[Layer 3] Asynchronous Reliable Broadcast (ARB) initialized.
+[Layer 3] Leaderless Multi-Master Consensus Engine initialized.
+[Layer 1] Distributed Shared Memory (DSM) Coherency Engine initialized.
+[Layer 3] Distributed Two-Phase Commit (2PC) Engine initialized.
+[Layer 3] Distributed Multi-Version Concurrency Control (MVCC) Engine initialized.
+[Layer 3] Distributed Wait-For Graph Deadlock Detection Engine initialized.
+[Layer 3] Distributed Shard Rebalancer & Partitioning Engine initialized.
+[Layer 3] Distributed Session Consistency Engine initialized.
+[Layer 3] Distributed Rate Limiting & Token Bucket Engine initialized.
+[Layer 3] Distributed Query Cost-Based Optimizer initialized.
+[Layer 3] Distributed Bloom Filter & Approximate Membership Engine initialized.
+[Layer 3] Distributed Lock-Free Concurrent SkipList Engine initialized.
+[Layer 3] Distributed Adaptive LSM-Tree Compaction Engine initialized.
+[Layer 3] Raft Snapshot Chunking & Log Compaction Engine initialized.
+[Layer 3] Distributed ACID Transaction & Banking Ledger initialized.
+[Layer 3] Distributed Multi-Tenant Metered Billing & Invoicing Engine initialized.
+[Layer 1] Preemptive Multitasking & Scheduler Initialized.
+[Layer 1] System Call Gate (int 0x80) registered at DPL 3.
+[Layer 6] StudioLens Window Compositor & Desktop Environment initialized.
+========================================
+ TorusOS: Categorized Help System
+========================================
+[Layer 0] TrustCore, HSM, ZTNA, PQC & Billing active.
+[Layer 1] Kernel Supervisor & Categorized Help Ready.
+[Layers 2-6] Billing, Bank, RaftSnap, LSM, SkipList live.
+Type 'help' to begin.
+
+torus> help
+=== TorusOS Command Index (Categorized & Alphabetized) ===
+
+[1. Core Kernel & System Supervision]
+  autoscale            - Show Predictive Autoscaling subsystem status
+  compositor           - Show Raytracing Window Compositor status
+  containers           - View active container envelopes
+  ebpf                 - Show eBPF subsystem & verifier status
+  ebpfload <prog>      - Verify and attach an eBPF trace program
+  encspawn <name>      - Launch a hardware-isolated confidential enclave
+  exec <file>          - Load and execute ELF binary in Ring-3 user space
+  fb                   - Show graphical framebuffer status
+  gc                   - Show AI Memory Allocator & GC status
+  gccompact            - Run predictive generational heap compaction
+  heal                 - Run heuristic kernel diagnostics and remediation
+  healing              - Show autonomous self-healing & AuraAI status
+  heapstat             - Show detailed heap allocations
+  help                 - Display this help message
+  hotfix <id>          - Apply zero-downtime cryptographic kernel hotfix
+  info                 - Show system status
+  ipc                  - View cross-container IPC message channels
+  logs                 - View kernel event logs
+  meminfo              - Display system memory & resources
+  mods                 - List loaded dynamic kernel modules
+  patches              - Show Live Kernel Hot-Patching status
+  pci                  - Enumerate PCI bus & hardware controllers
+  pods                 - List orchestrated container pods
+  posix                - Show POSIX compatibility subsystem status
+  procat <file>        - Read a virtual ProcFS telemetry file
+  procls               - List virtual ProcFS telemetry files
+  profile              - Show real-time CPU profiling & telemetry
+  ps                   - List active preemptive kernel tasks
+  render               - Cast raytracing rays and render compositor frame
+  replay               - Show Deterministic Replay & Time-Travel Debugger status
+  replayrec <session>  - Record multi-core execution trace for time-travel replay
+  ring3                - Test Ring-3 user mode isolation
+  runapp               - Execute Ring-3 container application via int 0x80
+  scalecheck           - Run predictive ML load forecast & autoscale
+  scanthreat           - Run cognitive threat scan on live telemetry
+  spawn <name>         - Spawn a new container dynamically
+  studio               - Launch StudioLens Window Compositor (Layer 6)
+  swap                 - Show virtual memory swapping & paging status
+  verify               - Show Formal Verification & Prover status
+  vm                   - Show hardware hypervisor & guest VM status
+  vmm                  - Show virtual memory page table status
+
+[2. Storage, Databases & Financial Ledger]
+  ahci                 - Show bare-metal AHCI SATA storage status
+  bank                 - Show Distributed Banking & ACID Ledger status
+  bankopen             - Open new double-entry ACID bank account
+  banktransfer         - Execute atomic ACID fund transfer between accounts
+  billing              - Show Multi-Tenant Metered Billing & Invoicing status
+  billgen              - Compile and generate cryptographically sealed invoice
+  billmeter            - Record resource consumption metric for tenant
+  bloom                - Show Distributed Bloom Filter status
+  bloomcheck           - Query probabilistic membership across cluster filters
+  cat <file>           - Read a file from TarFS
+  crdt                 - Show CRDT State Fabric status
+  crdtmerge <replica>  - Merge convergent CRDT state vectors across nodes
+  dfs                  - Show Distributed File System status
+  dfswrite <block>     - Replicate a block across cluster storage
+  kv                   - Show Distributed KV Store & Quantum-Safe status
+  kvput <k> <v>        - Store and replicate encrypted key-value record
+  ls                   - List TarFS files (Read-Only)
+  lsm                  - Show Adaptive LSM-Tree Compaction status
+  lsmcompact           - Trigger background SSTable merge compaction
+  mvcc                 - Show MVCC snapshot isolation status
+  mvccread <ts>        - Read historical version via MVCC timestamp snapshot
+  rcat <file>          - Read a file from RamFS
+  rls                  - List Writable RamFS files
+  rtouch <file>        - Create a new file in RamFS
+  rwrite <file> <text> - Write text to a RamFS file
+  skipinsert           - Execute atomic CAS key insertion into lock-free index
+  skiplist             - Show Lock-Free Concurrent SkipList status
+  snapshot             - Show Differential Snapshot & Rollback status
+  snapcreate <tag>     - Create a real-time state checkpoint
+  storage              - Show virtual block storage status
+
+[3. Networking, Distributed Consensus & Mesh]
+  2pc                  - Show Two-Phase Commit transaction status
+  2pctx <id>           - Execute atomic distributed 2PC transaction
+  arb                  - Show Asynchronous Reliable Broadcast status
+  arbbroadcast <msg>   - Execute asynchronous reliable broadcast of message
+  bft                  - Show PBFT Byzantine Fault Tolerance status
+  bftpropose <tx>      - Propose transaction across PBFT validator quorum
+  cdn                  - Show Distributed Edge CDN & caching status
+  cluster              - Show node clustering & consensus status
+  clsend <msg>         - Broadcast cluster consensus message
+  deadlock             - Show Wait-For Graph deadlock detection status
+  deadlockscan         - Scan global resource graph for dependency cycles
+  deploy <pod>         - Schedule and deploy a container pod
+  dlm                  - Show Distributed Lock Manager & 2PC status
+  dsm                  - Show Distributed Shared Memory status
+  dsmpage <addr>       - Trigger and resolve distributed memory page fault
+  epaxos               - Show EPaxos leaderless consensus status
+  epaxoscmd <data>     - Submit command via leaderless 1-RTT fast path
+  fabric               - Show Resource Fabric domains
+  federation           - Show Multi-Region Federation status
+  fedsync              - Synchronize state across global regions
+  gossip               - Show Gossip Protocol & Epidemic Dissemination status
+  gossiprumor <payload>- Broadcast epidemic rumor state across peer ring
+  ingress              - Show Global Anycast DNS & Edge Ingress status
+  kdsnap               - Show Kernel Distributed Snapshot status
+  kdsnaprun <id>       - Trigger kernel distributed state snapshot cut
+  mesh                 - Show Service Mesh routes and mTLS status
+  meshtunnel <service> - Establish secure mTLS tunnel to service
+  migrations           - Show live workload migration & HA status
+  migrateto <w> <node> - Live migrate workload to target node
+  net                  - Show TCP/IP network stack & ARP status
+  optcost              - Evaluate and cost-optimize a distributed SQL plan
+  optimizer            - Show Cost-Based Query Optimizer status
+  paxos                - Show Multi-Paxos Consensus & Leader Election status
+  paxosprop <data>     - Propose consensus value across Paxos acceptor quorum
+  purge <key>          - Purge a cache key across edge POPs
+  raft                 - Show Raft Consensus & Replication status
+  raftelect <entry>    - Replicate state entry across Raft cluster quorum
+  raftsnap             - Show Raft Snapshot & Log Compaction status
+  ratelimit            - Show Distributed Rate Limiting status
+  rdma                 - Show Zero-Copy RDMA & Fabric Transport status
+  rdmasync <node>      - Transfer memory block via zero-copy RDMA fabric
+  rebalance            - Show Shard Rebalancer status
+  rebalancecut         - Trigger dynamic shard rebalancing across cluster
+  rlcheck              - Check token bucket quota for incoming traffic
+  routeadd <d> <srv>   - Add Anycast DNS and Edge Ingress route
+  saga                 - Show Distributed Saga Transaction Coordinator status
+  sagaeval <flow>      - Execute distributed saga workflow with compensation
+  sdn                  - Show Software-Defined Networking vSwitch status
+  sdnrule <rule>       - Apply programmable SDN flow rule
+  services             - List legacy Service Mesh micro-services
+  session              - Show Session Consistency status
+  sessioncheck         - Verify read-your-writes session consistency token
+  snapchunk            - Stream compressed Raft snapshot chunk to follower
+  sockets              - View active network socket bindings
+  startvm <name>       - Boot a guest virtual machine instance
+  stream               - Show Stream Processing subsystem status
+  streameval <pipe>    - Execute stateful event stream topology pipeline
+  telemetry            - Show OpenTelemetry & trace exporter status
+  trace <name>         - Export a distributed trace span
+  vclock               - Show Vector Clock & Causality Tracker status
+  vclockinc <node>     - Increment causal vector clock for node
+  vectorclock          - Show Vector Clock & Causality Tracker status
+  ztna                 - Show Zero-Trust Network Access & SDP status
+  ztnaauth <device>    - Verify device posture and authorize access
+
+[4. Security, Cryptography, AI & Advanced Compute]
+  accelerator          - Show Heterogeneous AI Accelerator status
+  accelrun <model>     - Dispatch tensor workload to NPU hardware
+  anomaly              - Show AI Anomaly Detection & Threat Hunting status
+  audit <desc>         - Append cryptographic audit ledger entry
+  caps                 - Show Capabilities-Based Access Control tokens
+  chaos                - Show Chaos Engineering & resilience status
+  ckks <op>            - Run CKKS approximate vector/ML homomorphic computation
+  enclave              - Show Confidential Computing Enclaves status
+  fhe                  - Show Fully Homomorphic Encryption (GGV & CKKS) status
+  ggv <op>             - Run GGV exact integer homomorphic computation
+  hsm                  - Show Hardware Security Module & TPM 2.0 status
+  hsmsign <payload>    - Sign payload via hardware crypto processor
+  inject <fault>       - Inject a simulated fault scenario
+  intent               - Show Intent-Based Infrastructure Orchestrator status
+  intentapply <policy> - Reconcile declarative infrastructure intent
+  ledger               - Show Immutable Audit Ledger & Compliance status
+  lock <resource>      - Acquire a distributed lock lease
+  neural               - Show Neural Inference Mesh status
+  neuralinfer <model>  - Dispatch sharded AI model inference across nodes
+  pqc                  - Show Post-Quantum Cryptography status
+  pqckey <peer>        - Perform quantum-resistant key encapsulation
+  prove <module>       - Run formal safety proof check on module
+  secret <name>        - Retrieve encrypted secret token
+  smp                  - Show Symmetric Multiprocessing multi-core status
+  smpc                 - Show Secure Multi-Party Computation status
+  smpcshare <task>     - Aggregate threshold crypto shares across nodes
+  swarm                - Show AI Swarm Intelligence & Fleet Telemetry status
+  swarmsync            - Broadcast swarm telemetry and synchronize edge nodes
+  trustreg             - View TrustCore attestation registry
+  vault                - Show Encrypted Vault & secret manager status
+  wasm                 - Show WebAssembly Edge Runtime status
+  wasmeval <mod>       - Execute a WebAssembly edge module
+  zkp                  - Show Zero-Knowledge Proof Confidentiality status
+  zkpprove <assertion> - Verify zero-knowledge cryptographic proof
+torus> containers
+ID   Name               Trust     Ring  Mailbox
+-----------------------------------------------
+0x81   PhysicsContainer  VERIFIED  3     0x02
+0x82   GraphicsContainer VERIFIED  3     0x03
+0x83   Aura              VERIFIED  3     0x04
+0x84   StudioLens        VERIFIED  3     0x05
+torus> fabric
+Resource Fabric Domains (Layer 2)
+------------------------------------
+  - Compute Fabric [ACTIVE]
+  - Memory Fabric [ACTIVE]
+  - Graphics Fabric [ACTIVE]
+  - Audio Fabric [ACTIVE]
+torus> show this only
+
+```
+
+
+
+
+
  
 i think this evolution is almost over
 
@@ -11,18 +323,18 @@ qemu-system-x86_64 -cdrom torus-aura-master.iso -m 2G -vga std -serial stdio
 [4/5] Linking Master Image with -n (nmagic)...
 [5/5] Setting up Bootloader & Packaging ISO...
 
-=========================================================
+ 
         TorusOS Master ISO & Kernel Built Successfully!
-=========================================================
+ 
 [build_iso.sh] ISO ready.
 torus-aura> help
 
-=========================================================
+ 
               TORUS-AURA SYSTEM DASHBOARD
-=========================================================
+ 
   System Status : ACTIVE / HARDENED (Rolling Secret Active)
   Subsystems    : [NET] [CLI] [SECURITY] [NP-HANDSHAKE] [FIREWALL]
----------------------------------------------------------
+ 
   Available System Commands:
     firewall                - View Ring 0 hardened firewall metrics
     trustreg                - Inspect Trust Core Registry status
@@ -47,13 +359,13 @@ torus-aura> help
     version                 - Display TorusOS build & kernel version
     clear                   - Clear terminal screen buffer
     help                    - Display System Dashboard (Alias: 'dashboard')
-=========================================================
+ 
 
 torus-aura> firewall
 
-=========================================================
+ 
             TORUS-OS RING 0 HARDENED FIREWALL
-=========================================================
+ 
   Rolling Nonce Secret : 0x9D8FCD69 (Rotates every 64s)
   Anti-Replay Window   : ACTIVE (64s Time Bucket)
   Token Rate Limiter   : 100/100 Tokens Available
