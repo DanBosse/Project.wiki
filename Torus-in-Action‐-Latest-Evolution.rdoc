@@ -1,4 +1,5 @@
- i think this evolution is almost over
+ 
+i think this evolution is almost over
 
  ./build_iso.sh
 qemu-system-x86_64 -cdrom torus-aura-master.iso -m 2G -vga std -serial stdio
