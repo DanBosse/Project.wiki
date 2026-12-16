@@ -215,7 +215,7 @@ $$\text{TrustCore} \longrightarrow \text{Capability Token} \longrightarrow \text
 
 ### Layer 1: Kernel Layer (`Torus Kernel`)
 
-The sovereign supervisor governing physical execution and thread isolation.
+The supervisor governing physical execution and thread isolation.
 
 * **Responsibilities:** Memory virtualization, CPU scheduling, interrupt handling, system IPC routing, VFS, low-level hardware drivers.
 * **Boundary Rule:** No user-space service or container may bypass kernel interfaces.
