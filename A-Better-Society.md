@@ -96,7 +96,7 @@ The Commonwealth's ethos rests on ten interdependent values joining personal sov
 | General Welfare | “Good enough for the many, good enough for the one” — baselines that prevent collapse or neglect. |
 | Self-Interest | “Good enough for the one, good enough for the many” — autonomy and ambition as engines of innovation. |
 | Value | Net productive utility created by effort aligned with systemic harmony. |
-| Contracts | Binding, non-coerced agreements between sovereign agents — the basic units of socioeconomic life. |
+| Contracts | Binding, non-coerced agreements between agents — the basic units of socioeconomic life. |
 | Love | Commitment to another's flourishing without requiring immediate transactional return. |
 | Beauty | The synthesis in which each person's action also elevates the whole: “Best for All Together.” |
 
