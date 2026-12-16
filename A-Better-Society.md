@@ -391,7 +391,7 @@ Coordination runs across eleven levels, from global standards down to the indivi
 | Choice | Enterprise & Family | 0.3 | Domestic sovereignty, enterprise creation, educational curriculum choice. |
 | Momentum | Contractual Circles | 0.2 | Bilateral commercial agreements, collabourative research projects, trade pacts. |
 | Inception | Conscious Ideation | 0.1 | Intellectual genesis, artistic composition, proprietary invention design. |
-| Legacy | Sovereign Individual | 0.0 | Absolute individual autonomy, cognitive sanctuary, inalienable liberty. |
+| Legacy | Individual | 0.0 | Absolute individual autonomy, cognitive sanctuary, inalienable liberty. |
 
 When valid policies at different levels collide, higher-weight dimensions (0.7–1.0) prevail only on cross-boundary infrastructure, planetary baselines, and external defence. Lower-weight dimensions (0.0–0.6) keep presumptive autonomy over local civic life and individual sovereignty, unless objective spillover harm is verified through Tensor 36. All eleven dimensions remain subordinate to the Constitution (Tier 1) and Basic Law (Tier 2).
 
@@ -425,7 +425,7 @@ Each sector has a primary growth lever, an author-estimated GDP multiplier over 
 |---|---|---|---|---|
 | 1 | Energy | Accelerated capital expensing for small modular reactors, fusion research, and ultra-high-density storage. | 3.8x (10-Year Horizon) | Tensor 15 (Availability) |
 | 2 | Agriculture | Subsidies for precision vertical farming, soil microbiomics, and automated closed-loop nutrient cycling. | 2.1x (5-Year Horizon) | Tensor 7 (Improve Health) |
-| 3 | Manufacturing | Matching grants for sovereign additive manufacturing centres and reconfigurable robotic assembly lines. | 2.9x (7-Year Horizon) | Tensor 8 (Improve Wealth) |
+| 3 | Manufacturing | Matching grants for additive manufacturing centres and reconfigurable robotic assembly lines. | 2.9x (7-Year Horizon) | Tensor 8 (Improve Wealth) |
 | 4 | Construction | Standardized algorithmic building codes and modular prefabricated structural incentives. | 2.4x (5-Year Horizon) | Tensor 9 (Improve Standards) |
 | 5 | Transportation | Right-of-way guarantees and public-private co-financing for magnetic levitation and autonomous freight corridors. | 2.7x (8-Year Horizon) | Tensor 5 (Procedure) |
 | 6 | Communications | Universal fiber-to-the-premise rollout and open spectrum allocation for mesh broadband grids. | 3.2x (4-Year Horizon) | Tensor 30 (Protocols) |
