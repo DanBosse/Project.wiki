@@ -99,7 +99,7 @@ Leaks       : 3
 
 ### Phase 6: Ring-3 Containers
 
-*Establish the distinctive architectural identity of TorusOS.*
+*Establish the distinctive architectural identity of TorusSM.*
 
 * **Core Components**: Lightweight container processes (`PhysicsLab`, `GraphicsStudio`, `Aura`) bound to isolated mailboxes, tasks, and trust credentials.
 * **Core Commands**: `containers`
@@ -178,11 +178,11 @@ Every studio, lab, suite, and engine is formally demoted from an architectural p
 
 ---
 
-# TorusOS Architectural Specification
+# TorusSM state machine Architectural Specification
 
 ## Core System Invariants
 
-The foundation of TorusOS consists of **6 structural layers**. Everything else—every studio, lab, tool, and workspace layout—is an emergent payload running inside a container envelope.
+The foundation of TorusOSTorusSMconsists of **6 structural layers**. Everything else—every studio, lab, tool, and workspace layout—is an emergent payload running inside a container envelope.
 
 $$\text{Trust} \longrightarrow \text{Kernel} \longrightarrow \text{Resource Fabric} \longrightarrow \text{Service Mesh} \longrightarrow \text{Containers} \longrightarrow \text{Workspace}$$
 
@@ -269,10 +269,10 @@ $$\text{Container } [ \text{ID} \mid \text{Trust State} \mid \text{Capability Se
 
 ---
 
-## Complete TorusOS Topology Tree
+## Complete TorusSM state machine Topology Tree
 
 ```
-TorusOS
+TorusSM state machine
 │
 ├── 0. Trust Layer
 │   └── TrustCore
