@@ -626,7 +626,7 @@ Writing to 'stdio:torus-aura-master.iso' completed successfully.
 >
 > trust_core
 
-[TrustCore] Running full-spectrum sovereign hardware & container attestation...
+[TrustCore] Running full-spectrum hardware & container attestation...
 [TrustCore] Container 0x01 (UserTerminal):    VERIFIED [Sandbox: Strict, IPC: Active]
 [TrustCore] Container 0x02 (StudioLens):      VERIFIED [Sandbox: Strict, Telemetry: Active]
 [TrustCore] Container 0x03 (NetStack):        VERIFIED [Sandbox: Strict, Isolation: Active]
