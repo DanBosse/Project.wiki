@@ -1,8 +1,8 @@
-# TorusOS: Convergence and Spatial Determinism
+# TorusSM state machine: Convergence and Spatial Determinism
 
 ## Comprehensive Technical & Architectural Report
 
-**System Target:** Full-Stack Deterministic Operating System Architecture (Tiers 0–6)
+**System Target:** Full-Stack Deterministic State Machine Architecture (Tiers 0–6)
 
 **Current Milestone Status:** M18 Convergence (Active Implementation Phase)
 
@@ -12,27 +12,27 @@
 
 Traditional operating systems are constrained by decades-old general-purpose design paradigms, relying on heuristic scheduling, stochastic thread management, and heavy software abstraction layers. These architectures introduce unpredictable latency, high CPU overhead, and fragmented hardware utilization.
 
-**TorusOS** breaks away from this legacy model. It is designed from the bare metal up as a **deterministic, spatial, and computing architecture**. By uniting low-level kernel primitives, mathematical manifold resonance engines, a zero-copy optical backplane, and heterogeneous hardware coprocessors into a single cohesive organism, TorusOS redefines how modern high-performance and AI-driven workloads interact with silicon.
+**TorusSM** breaks away from this legacy model. It is designed from the bare metal up as a **deterministic, spatial, and computing architecture**. By uniting low-level kernel primitives, mathematical manifold resonance engines, a zero-copy optical backplane, and heterogeneous hardware coprocessors into a single cohesive organism, TorusSM redefines how modern high-performance and AI-driven workloads interact with silicon.
 
 ---
 
-## 2. The Core Paradigm: Why TorusOS Is a New Method of Computing
+## 2. The Core Paradigm: Why TorusSM Is a New Method of Computing
 
-To understand why TorusOS represents a fundamental shift in computing, it is necessary to contrast traditional operating systems with this new paradigm:
+To understand why TorusSM represents a fundamental shift in computing, it is necessary to contrast traditional operating systems with this new paradigm:
 
 * **Stochastic Execution vs. Mathematical Determinism:**
 * *Legacy OS:* Relies on general-purpose schedulers that hope threads complete within acceptable timeframes, leading to scheduling jitter and latency spikes.
-* *TorusOS:* Employs a deterministic opcode dispatcher and formal method verification (such as frequency manifold resonance and Jacobian stability invariants) to ensure execution states are mathematically provable and bounded down to the clock cycle.
+* *TorusSM:* Employs a deterministic opcode dispatcher and formal method verification (such as frequency manifold resonance and Jacobian stability invariants) to ensure execution states are mathematically provable and bounded down to the clock cycle.
 
 
 * **General-Purpose Bloat vs. Vertical Convergence:**
 * *Legacy OS:* Acts as a heavy middleman between applications and hardware, requiring complex drivers, virtualization layers, and translation stacks.
-* *TorusOS:* Operates as a unified vertical stack where the programming model, kernel execution lanes, spatial user interface, and coprocessor silicon speak the exact same native dialect.
+* *TorusSM:* Operates as a unified vertical stack where the programming model, kernel execution lanes, spatial user interface, and coprocessor silicon speak the exact same native dialect.
 
 
 * **Application-First vs. Spatial-First Architecture:**
 * *Legacy OS:* Treats the user interface as a collection of isolated 2D application windows stacked on top of a desktop shell.
-* *TorusOS:* Implements a continuous **Tier 6 Spatial Compositor** natively bound to hardware framebuffers, treating system telemetry, AI inference engines, physics simulations, and studio workflows as interconnected nodes within a spatial matrix.
+* *TorusSM:* Implements a continuous **Tier 6 Spatial Compositor** natively bound to hardware framebuffers, treating system telemetry, AI inference engines, physics simulations, and studio workflows as interconnected nodes within a spatial matrix.
 
 
 
@@ -40,7 +40,7 @@ To understand why TorusOS represents a fundamental shift in computing, it is nec
 
 ## 3. Architectural Breakdown: Tiers 0 through 6
 
-TorusOS is structured across a rigorous tiered framework that governs everything from low-level boot initialization to high-level spatial rendering:
+TorusSM is structured across a rigorous tiered framework that governs everything from low-level boot initialization to high-level spatial rendering:
 
 ### Tier 0–2: Core Boot, Memory, and Protection Subsystems
 
@@ -63,7 +63,7 @@ TorusOS is structured across a rigorous tiered framework that governs everything
 
 ## 4. The Hardware Co-Processing Matrix
 
-TorusOS achieves true hardware unification by directly integrating a heterogeneous silicon quad through a high-speed communication fabric:
+TorusSM achieves true hardware unification by directly integrating a heterogeneous silicon quad through a high-speed communication fabric:
 
 * **AuraPU Matrix Core:** A 1024-core Tensor NPU dedicated to universal neural tensor routing, gradient synchronization, and AI model inference.
 * **AuraDPU Fabric:** A PCIe Gen6 and NVMe offload engine that accelerates zero-copy stream routing and asset streaming.
@@ -84,11 +84,11 @@ TorusOS achieves true hardware unification by directly integrating a heterogeneo
 * **Active Operational Focus:** Hardening the Ring 0 execution sandbox and conducting deep concurrency stress testing on the master macro pipelines across the AuraLink backplane.
 
 ---
-# TorusOS Engineering Specification Document
+# TorusSM state machine Engineering Specification Document
 
 ## Document ID: TORUS-SPEC-T6SC-0429
 
-**System Architecture:** TorusOS Full-Stack Deterministic OS (Tiers 0–6)
+**System Architecture:** TorusSM Full-Stack Deterministic State Machine (Tiers 0–6)
 
 **Component:** Tier 6 Spatial Compositor (`spatial_compositor.c` / `spatial_compositor.h`)
 
@@ -98,7 +98,7 @@ TorusOS achieves true hardware unification by directly integrating a heterogeneo
 
 ## 1. Overview & Architectural Purpose
 
-The **Tier 6 Spatial Compositor** is the high-performance windowing and UI rendering backbone of TorusOS. Unlike legacy 2D window managers that rely on abstract event loops and asynchronous window servers, the TorusOS Spatial Compositor operates directly on top of bootloader-provided **Linear Framebuffers (LFB)** via Multiboot VBE/UEFI handover.
+The **Tier 6 Spatial Compositor** is the high-performance windowing and UI rendering backbone of TorusSM. Unlike legacy 2D window managers that rely on abstract event loops and asynchronous window servers, the TorusSM Spatial Compositor operates directly on top of bootloader-provided **Linear Framebuffers (LFB)** via Multiboot VBE/UEFI handover.
 
 It manages multi-workspace spatial layouts, dynamic window focus rings, real-time status telemetry blocks, and hardware-accelerated color pipelines with zero-copy overhead.
 
