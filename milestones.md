@@ -51,7 +51,7 @@ Here is a consolidated, high-impact release of the **TorusSM Milestone Progress 
 
 ## Executive Summary
 
-Following an intensive engineering sprint, **TorusOS** has crossed a major architectural threshold: successfully transitioning from a text-based CLI environment into a fully operational, high-resolution windowed desktop running in 1024x768x32 graphics mode via Multiboot Linear Framebuffer (LFB) handoff.
+Following an intensive engineering sprint, **TorusSM** has crossed a major architectural threshold: successfully transitioning from a text-based CLI environment into a fully operational, high-resolution windowed desktop running in 1024x768x32 graphics mode via Multiboot Linear Framebuffer (LFB) handoff.
 
 Concurrently, the entire platform build log has achieved a **100% warning-free compilation state**, backed by clean local snapshot backups and remote version control synchronization.
 
@@ -138,17 +138,17 @@ Platform Readiness Overview
 ---
 
 
-# TorusOS Platform — Comprehensive Milestone Status & Engineering Report
+# TorusSM state machine Platform — Comprehensive Milestone Status & Engineering Report
 
 **Report Date:** October 29, 2026
 
-**System Target:** Full-Stack Deterministic Operating System Architecture (Tiers 0–6)
+**System Target:** Full-Stack Deterministic State Machine Architecture (Tiers 0–6)
 
 ---
 
 ## Executive Summary
 
-Following a high-velocity engineering sprint, TorusOS has successfully crossed a major architectural threshold: transitioning from a text-based CLI environment into a fully operational, high-resolution windowed graphical desktop. With the implementation of bootloader-provided Linear Framebuffer (LFB) handover via Multiboot graphics headers and real-time spatial compositor integration, the platform's graphical subsystem is now actively rendering at 1024x768x32 resolution.
+Following a high-velocity engineering sprint, TorusSM has successfully crossed a major architectural threshold: transitioning from a text-based CLI environment into a fully operational, high-resolution windowed graphical desktop. With the implementation of bootloader-provided Linear Framebuffer (LFB) handover via Multiboot graphics headers and real-time spatial compositor integration, the platform's graphical subsystem is now actively rendering at 1024x768x32 resolution.
 
 Concurrently, the entire codebase has achieved a **100% warning-free compilation state**, backed by secure local snapshot backups and full synchronization to GitHub. Overall platform readiness continues to accelerate toward the completion of **M18 (Convergence)**.
 
