@@ -508,7 +508,7 @@ Proposed measures must pass all Peaks of conceptual clarity and Anchors of empir
 | Contractual independence | Voluntary agreements between consenting adults remain unimpeded, provided they do not violate the Truces. |
 | Equal Commonwealth dividend | Every citizen is an equal shareholder in public resources, entitled to passive returns from state-managed natural assets. |
 | Equal democratic participation | An equal, non-transferable vote, protected against entrenchment by the one-term, five-year-maximum limit. |
-| Sovereign & inter-regional mobility | The right to enter, remain in, and leave the Commonwealth without arbitrary exile, and to move, reside, and work in any region without residency discrimination. |
+| Inter-regional mobility | The right to enter, remain in, and leave the Commonwealth without arbitrary exile, and to move, reside, and work in any region without residency discrimination. |
 | Legal & procedural due process | No arbitrary detention, warrantless search or seizure, self-incrimination, double jeopardy, or cruel and unusual punishment; presumption of innocence, habeas corpus, counsel, and a public, auditable trial in reasonable time. |
 | Expression, press, assembly, association | Freedom of conscience, speech, independent press and media, peaceful assembly, and voluntary association, bounded only by respect for the Truces. |
 | Equal protection | Equality before and under the law, without systemic, human, or algorithmic discrimination based on origin, identity, belief, age, sex, or physical/cognitive variance. |
