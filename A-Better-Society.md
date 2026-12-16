@@ -222,7 +222,7 @@ Does it help people comprehend, stand, work, and live together, as one Commonwea
 | 32. Stand Together | Mutual Defence & Solidarity | Invariant mutual assistance against existential shocks. Establishes unwavering shared defence of constitutional liberties. |
 | 33. Work Together | Collabourative Production | Synergistic economic cooperation on grand infrastructure. Coordinates multi-sector resource mobilization for civil progress. |
 | 34. Live Together | Harmonious Habitation | Civil coexistence across diverse cultural, spiritual, and aesthetic paths. Preserves domestic tranquility while honoring the 26 Truces. |
-| 35. Integration & Unified Commonwealth | Systemic Civic Synthesis | The living state in which distinct sovereign individuals and shared institutions operate as a coherent, non-fragmented whole. Synthesizes individual identity with collective belonging ("Best for All Together"). |
+| 35. Integration & Unified Commonwealth | Systemic Civic Synthesis | The living state in which distinct individuals and shared institutions operate as a coherent, non-fragmented whole. Synthesizes individual identity with collective belonging ("Best for All Together"). |
 
 ### Vector VIII — Tensor 36, the Inquiry Vector
 
