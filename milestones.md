@@ -35,15 +35,15 @@ Tasks Active : 3
 Mailboxes    : 4
 TarFS Files  : 12
 
-Here is a consolidated, high-impact release of the **TorusOS Milestone Progress & Architecture Status Report**, updated to reflect your latest structural rational alignment and recent engineering breakthroughs.
+Here is a consolidated, high-impact release of the **TorusSM Milestone Progress & Architecture Status Report**, updated to reflect your latest structural rational alignment and recent engineering breakthroughs.
 
 ---
 
-# TorusOS Engineering Status & Architecture Report
+# TorusSM state machine Engineering Status & Architecture Report
 
 **Report Date:** October 31, 2026
 
-**Target:** Full-Stack Deterministic Operating System & Structural Rational Architecture
+**Target:** Full-Stack Deterministic State Machine & Structural Rational Architecture
 
 **Platform Status:** 78% Core Platform Readiness | M18 Convergence (In Progress)
 
