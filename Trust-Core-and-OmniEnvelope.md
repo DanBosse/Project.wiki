@@ -58,7 +58,7 @@ Before the target subsystem or hardware accelerator pipeline is allowed to unpac
 
 ### 3. Why This Approach Wins
 
-By pairing the `omni_envelope` with `trust_core`, TorusOS achieves robust security without sacrificing performance:
+By pairing the `omni_envelope` with `trust_core`, TorusSM achieves robust security without sacrificing performance:
 
 * **Zero Trust Boundaries:** No subsystem blindly trusts another; every cross-boundary transition must be explicitly packaged and verified.
 * **Deterministic Performance:** Unlike blockchain networks that rely on asynchronous consensus, `trust_core` performs cryptographic validation in localized, predictable microsecond cycles.
