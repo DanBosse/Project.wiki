@@ -72,7 +72,7 @@ Because manifold states involve complex geometric and frequency-based vectors ra
 
 ### 1. The Role of `GDOCK-FM-RESONANCE` in State Routing
 
-Traditional operating systems pass process states via rigid inter-process communication (IPC) channels and memory buffers, which struggle with multi-dimensional data structures. TorusOS handles this through **manifold-based execution**:
+Traditional operating systems pass process states via rigid inter-process communication (IPC) channels and memory buffers, which struggle with multi-dimensional data structures. TorusSM handles this through **manifold-based execution**:
 
 * **Topological Mapping:** State variables (such as spatial coordinates, velocity vectors, and rendering frames) are treated as points or trajectories across a geometric manifold.
 * **Resonance Channels:** Compute tasks and rendering updates are routed based on "resonance"—matching the workload to the most efficient processing channel (whether a CPU core, a spatial rendering loop, or an accelerator subsystem stub like the AuraPU or VPU).
@@ -127,7 +127,7 @@ By combining `GDOCK-FM-RESONANCE` with the `omni_envelope`, TorusOS achieves sev
 
 If TorusSM extends its execution model beyond a single bare-metal machine into a distributed, peer-to-peer (P2P) network fabric—allowing multi-node manifold synchronization (e.g., distributed spatial compositors or clustered PhysicsLab simulation nodes)—the security paradigm shifts from *isolated memory* to **secure cryptographic transport**.
 
-Even in a distributed P2P environment, TorusOS achieves absolute security without relying on a blockchain ledger. Here is how **`omni_envelope`** and **`trust_core`** handle secure P2P transmissions:
+Even in a distributed P2P environment, TorusSM achieves absolute security without relying on a blockchain ledger. Here is how **`omni_envelope`** and **`trust_core`** handle secure P2P transmissions:
 
 ---
 
