@@ -24,7 +24,7 @@
 
 ## Integrated Studio & Productivity Suites
 
-TorusOS features deeply embedded, native applications designed for development, creative engineering, and media production:
+TorusSM features deeply embedded, native applications designed for development, creative engineering, and media production:
 
 * **Office (`office`, `officecomms`, `officetelemetry`)**: A native document productivity suite providing word processing, spreadsheets, and presentations with absolute data sovereignty.
 * **Aura AI (`aura`)**: Ring 0 Intelligence Core and neural reasoning engine connected directly to the hardware backplane.
