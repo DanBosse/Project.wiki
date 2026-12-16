@@ -150,7 +150,7 @@ Before two remote TorusSM nodes accept an `omni_envelope` from one another, thei
 
 Blockchain P2P networks rely on a **global broadcast model**—every transaction or block must be flooded to every node in the network, creating massive traffic overhead and latency.
 
-* **Manifold-Targeted P2P:** TorusOS utilizes `GDOCK-FM-RESONANCE` coordinate mapping. Envelopes are routed **directly** via point-to-point or mesh channels to specific destination nodes based on spatial and frequency routing vectors. There is no idle broadcasting, no mempool congestion, and no global ledger synchronization.
+* **Manifold-Targeted P2P:** TorusSM utilizes `GDOCK-FM-RESONANCE` coordinate mapping. Envelopes are routed **directly** via point-to-point or mesh channels to specific destination nodes based on spatial and frequency routing vectors. There is no idle broadcasting, no mempool congestion, and no global ledger synchronization.
 
 ### 4. Replay and Man-in-the-Middle (MitM) Defense
 
@@ -187,7 +187,7 @@ Every elliptic curve used in cryptography ($y^2 = x^3 + ax + b$) is, when viewed
 2. **Ring Lattices and Cyclic Symmetry (ML-DSA / Dilithium)**:
 Post-quantum lattice cryptography relies heavily on polynomial rings like $\mathbb{Z}_q[X]/(X^n + 1)$. The multiplication of polynomials modulo $X^n + 1$ introduces cyclic, rotational wrap-around properties. In multi-dimensional frequency space, this cyclic boundary condition is mathematically identical to a **toroidal coordinate system** where the edges wrap continuously back into themselves without boundary distortion.
 3. **Topological Ininvariants vs. Static Keys**:
-Traditional security relies on the *difficulty* of breaking a computation (like factoring a massive semiprime). TorusOS and manifold-based security treat security as a **topological invariant**—much like the `TORU:ENV` magic envelope. If an unauthorized actor tampers with a payload, they aren't just failing a mathematical check; they are introducing a geometric tear into the phase manifold, which is instantly rejected by the static-memory verification arena.
+Traditional security relies on the *difficulty* of breaking a computation (like factoring a massive semiprime). TorusSM and manifold-based security treat security as a **topological invariant**—much like the `TORU:ENV` magic envelope. If an unauthorized actor tampers with a payload, they aren't just failing a mathematical check; they are introducing a geometric tear into the phase manifold, which is instantly rejected by the static-memory verification arena.
 
 In short: whether it's elliptic curves, lattice rings, or TorusSM envelope pipelines, encryption codes map cleanly to tori because **a torus is the simplest closed, continuous multi-dimensional space that allows information to flow infinitely without losing its boundaries.**
 
