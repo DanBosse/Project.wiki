@@ -1,5 +1,5 @@
 
-# TorusSM: Sovereign Convergence State Machine
+# TorusSM: State Machine
 
 > **[A Better Society](https://github.com/DanBosse/Project/wiki/A-Better-Society)** — an example of what the AI can do, and where its author wants to take it: the AI and workflow framework (map everything out · keep track of everything · evaluate · debate) that runs on the TorusSM / AuraAI state machine described in this wiki.
 
