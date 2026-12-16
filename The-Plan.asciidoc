@@ -169,10 +169,10 @@ Stage10  Apps                ✗
 Stage11  Self Hosting        ✗
 Stage12  OS Identity         Emerging
  
-Here is a clear, polished, and systematically restructured architectural specification for TorusOS based on your structural rational design.
+Here is a clear, polished, and systematically restructured architectural specification for TorusSM based on your structural rational design.
 
 ---
- Here is the refined, unified system architecture for TorusOS based on the container-native design principle.
+ Here is the refined, unified system architecture for TorusSM based on the container-native design principle.
 
 Every studio, lab, suite, and engine is formally demoted from an architectural pillar down to its proper structural role: a **sealed execution container** running on top of immutable system invariants.
 
