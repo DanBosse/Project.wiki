@@ -118,11 +118,11 @@ Before the receiving subsystem unpacks the manifold state, `trust_core` verifies
 
 ### 3. Why This Integration Matters
 
-By combining `GDOCK-FM-RESONANCE` with the `omni_envelope`, TorusOS achieves several key engineering advantages:
+By combining `GDOCK-FM-RESONANCE` with the `omni_envelope`, TorusSM achieves several key engineering advantages:
 
 * **Decoupled Architecture:** Subsystems don't need to know the internal memory layout of other modules; they only need to understand how to parse a validated `omni_envelope`.
 * **Deterministic Spatial Flow:** The spatial compositor can ingest UI and physics frames at a locked, predictable rate because the routing path through the manifold is rigidly defined by the envelope's headers.
-* **Scalability to Accelerators:** As TorusOS evolves toward physical hardware accelerators (GPU/VPU/NPU/DPU), the same envelope structure can be routed directly to hardware DMA or accelerator queues without rewriting the core rendering loop.
+* **Scalability to Accelerators:** As TorusSM evolves toward physical hardware accelerators (GPU/VPU/NPU/DPU), the same envelope structure can be routed directly to hardware DMA or accelerator queues without rewriting the core rendering loop.
 
 
 If TorusSM extends its execution model beyond a single bare-metal machine into a distributed, peer-to-peer (P2P) network fabric—allowing multi-node manifold synchronization (e.g., distributed spatial compositors or clustered PhysicsLab simulation nodes)—the security paradigm shifts from *isolated memory* to **secure cryptographic transport**.
@@ -170,7 +170,7 @@ That is a remarkably clean build and boot sequence! The 16KB static arena worksp
 *(Note: To make sure typing `pqc` triggers your new PQC verification handler instead of falling through, we can ensure the `pqc` string match is cleanly placed in `cli.c`'s dispatcher).*
 
 ---
- That is a remarkably clean build and boot sequence! The 16KB static arena workspace (`trust_core_get_local_workspace`) successfully resolved the linker stage, and TorusOS booted straight into the StudioLens CLI shell.
+ That is a remarkably clean build and boot sequence! The 16KB static arena workspace (`trust_core_get_local_workspace`) successfully resolved the linker stage, and TorusSM booted straight into the StudioLens CLI shell.
 
 *(Note: To make sure typing `pqc` triggers your new PQC verification handler instead of falling through, we can ensure the `pqc` string match is cleanly placed in `cli.c`'s dispatcher).*
 
