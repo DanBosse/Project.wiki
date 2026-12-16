@@ -163,7 +163,7 @@ To protect P2P transmissions from being captured and replayed by malicious actor
 
 ### Why This P2P Model Outperforms Blockchains
 
-By handling P2P security through direct cryptographic envelopes and mutual attestation rather than distributed consensus, TorusOS maintains **microsecond-level communication speeds** across nodes. It gives you the collaborative power of a distributed network with the speed, determinism, and ironclad security of a sovereign kernel.
+By handling P2P security through direct cryptographic envelopes and mutual attestation rather than distributed consensus, TorusOS maintains **microsecond-level communication speeds** across nodes. It gives you the collaborative power of a distributed network with the speed, determinism, and ironclad security of a kernel.
 
 That is a remarkably clean build and boot sequence! The 16KB static arena workspace (`trust_core_get_local_workspace`) successfully resolved the linker stage, and TorusOS booted straight into the StudioLens CLI shell.
 
