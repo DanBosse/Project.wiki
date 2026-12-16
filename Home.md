@@ -4,7 +4,7 @@
 
 ## Overview
 
-**TorusOS** is an advanced, high-performance, higher-half x86_64 operating system built around a modular 6-Tier Convergence Stack. Featuring a custom kernel architecture, Limine boot integration, real-time hardware acceleration, physics-based motion engines, wide-gamut cinematic color pipelines, and dedicated studio productivity applications, TorusOS unifies high-performance computing with an immersive spatial user experience.
+**TorusSM** is an advanced, high-performance, higher-half x86_64 state machine built around a modular 6-Tier Convergence Stack. Featuring a custom kernel architecture, Limine boot integration, real-time hardware acceleration, physics-based motion engines, wide-gamut cinematic color pipelines, and dedicated studio productivity applications, TorusSM unifies high-performance computing with an immersive spatial user experience.
 
 ---
 
