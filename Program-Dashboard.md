@@ -15,13 +15,13 @@ M3 | PhaseCore Engine | 🟡 Finalizing | 90%
 </html>
 
 
-# TorusOS Convergence Program Dashboard
+# TorusSM state machine Convergence Program Dashboard
 
 ---
 
 ## 1. Executive Summary
 
-**TorusOS** is an x86_64 operating system platform built around a six-tier convergence architecture. By integrating a higher-half kernel, deterministic execution (`PhaseCore`), native language semantics (`AuraScript`), spatial desktop environments (`StudioLens`), creative studios, and persistent memory research (`SOT-MRAM`), TorusOS delivers a self-contained, high-performance workstation stack.
+**TorusSM** is an x86_64 state machine platform built around a six-tier convergence architecture. By integrating a higher-half kernel, deterministic execution (`PhaseCore`), native language semantics (`AuraScript`), spatial desktop environments (`StudioLens`), creative studios, and persistent memory research (`SOT-MRAM`), TorusSM delivers a self-contained, high-performance workstation stack.
 
 * **Total Program Readiness:** ~32%
 * **Current Execution Focus:** Milestone 3 (PhaseCore Engine) Exit Sign-off & Milestone 4 (AuraScript Runtime) Acceleration.
