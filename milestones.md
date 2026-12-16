@@ -101,7 +101,7 @@ Platform Readiness Overview
 
 * **M14 Security Enclave (TrustCore):** Ring 3/0 capability isolation, hardware pipe locks, and `TrustCore` memory fence enforcement.
 * **M15–M17 Coprocessor Matrix:** AuraPU (1024-core Tensor NPU), AuraDPU (PCIe Gen6 / NVMe offload), and AuraVPU (Ray tracing & 8K spatial encode).
-* **M18 Sovereign Convergence:** Full-stack hardware unification across the AuraLink optical backplane.
+* **M18 Convergence:** Full-stack hardware unification across the AuraLink optical backplane.
 
 ---
 
@@ -192,7 +192,7 @@ Concurrently, the entire codebase has achieved a **100% warning-free compilation
 
 * **M14 Security Enclave**: Ring 3/0 secure isolation, hardware pipe locks, and memory fence enforcement.
 * **M15–M17 Coprocessor Matrix**: AuraPU (1024-core Tensor NPU), AuraDPU (PCIe Gen6 / NVMe offload), and AuraVPU (Ray tracing & 8K spatial encode).
-* **M18 Sovereign Convergence**: Full-stack hardware unification across the AuraLink optical backplane.
+* **M18 Convergence**: Full-stack hardware unification across the AuraLink optical backplane.
 
 ---
 
