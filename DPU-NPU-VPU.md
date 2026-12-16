@@ -6,4 +6,4 @@ AuraPU instantly ingests those stream buffers for neural inference, style transf
 
 AuraVPU immediately renders the processed frames onto the spatial canvas with hardware ray tracing.
 
-Everything is interlinked into the core telemetry and master macro pipeline, achieving true Sovereign Convergence across your creative workstation architecture.
+Everything is interlinked into the core telemetry and master macro pipeline, achieving true Convergence across your creative workstation architecture.
