@@ -1,4 +1,4 @@
-**AuraSpring** is the high-performance physics simulation workspace and multi-body dynamics engine within TorusOS, designed specifically to bring real-time, physically accurate spatial force calculations and material deformations directly to your creative workstation.
+**AuraSpring** is the high-performance physics simulation workspace and multi-body dynamics engine within TorusSM, designed specifically to bring real-time, physically accurate spatial force calculations and material deformations directly to your creative workstation.
 
 Operating as an integrated tier within the ecosystem, AuraSpring leverages the full hardware quad (**CPU + AuraPU + AuraDPU + AuraVPU**) to eliminate the traditional bottlenecks of software-based physics solvers.
 
@@ -9,7 +9,7 @@ Operating as an integrated tier within the ecosystem, AuraSpring leverages the f
 #### 1. Multi-Body Dynamics & Rigid-Body Solvers
 
 * **Sub-Millisecond Collisions:** Handles thousands of rigid and articulated bodies simultaneously using constraint-based impulse solvers.
-* **Deterministic Execution:** Tied directly into the TorusOS **PhaseCore** execution engine, ensuring that deterministic simulation states can be replayed frame-by-frame without floating-point drift.
+* **Deterministic Execution:** Tied directly into the TorusSM **PhaseCore** execution engine, ensuring that deterministic simulation states can be replayed frame-by-frame without floating-point drift.
 * **Direct Shell Integration:** Accessible via commands like `auraspring` (interactive workspace), `physicslab` (advanced debugging and constraint inspection), and `physicstest` (automated stress and saturation benchmarks).
 
 #### 2. Spatial Force Field Engine
