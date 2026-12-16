@@ -152,7 +152,7 @@ To maximize momentum, tackle the roadmap in this order:
 
 1. **TarFS `ls` & `cat**` (Quick win: makes the state machine feel instantly alive).
 2. **Real Scheduler & CPU% Tracking** (The core technical bottleneck).
-3. **Trust Registry & `containers**` (Establishes the unique TorusOS platform identity).
+3. **Trust Registry & `containers**` (Establishes the unique TorusSM platform identity).
 4. **Ring-3 Isolation** (The ultimate architectural leap).
 
 Stage 0  Boot                ✓
@@ -167,7 +167,7 @@ Stage 8  User Processes      ◯
 Stage 9  Drivers             ◯
 Stage10  Apps                ✗
 Stage11  Self Hosting        ✗
-Stage12  OS Identity         Emerging
+Stage12  State Machine Identity         Emerging
  
 Here is a clear, polished, and systematically restructured architectural specification for TorusSM based on your structural rational design.
 
@@ -182,7 +182,7 @@ Every studio, lab, suite, and engine is formally demoted from an architectural p
 
 ## Core System Invariants
 
-The foundation of TorusOSTorusSMconsists of **6 structural layers**. Everything else—every studio, lab, tool, and workspace layout—is an emergent payload running inside a container envelope.
+The foundation of TorusSM consists of **6 structural layers**. Everything else—every studio, lab, tool, and workspace layout—is an emergent payload running inside a container envelope.
 
 $$\text{Trust} \longrightarrow \text{Kernel} \longrightarrow \text{Resource Fabric} \longrightarrow \text{Service Mesh} \longrightarrow \text{Containers} \longrightarrow \text{Workspace}$$
 
@@ -204,7 +204,7 @@ TorusOS System Topology
 
 ### Layer 0: Trust Layer (`TrustCore`)
 
-The root invariant of TorusOS. Code cannot execute without continuous trust verification.
+The root invariant of TorusSM. Code cannot execute without continuous trust verification.
 
 * **Responsibilities:** Cryptographic attestation, identity verification, integrity monitoring, capability token generation, policy enforcement, hardware-backed audit logging.
 * **Execution Flow:**
