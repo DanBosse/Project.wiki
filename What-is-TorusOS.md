@@ -12,7 +12,7 @@
 
 Traditional operating systems are constrained by decades-old general-purpose design paradigms, relying on heuristic scheduling, stochastic thread management, and heavy software abstraction layers. These architectures introduce unpredictable latency, high CPU overhead, and fragmented hardware utilization.
 
-**TorusOS** breaks away from this legacy model. It is designed from the bare metal up as a **deterministic, spatial, and sovereign computing architecture**. By uniting low-level kernel primitives, mathematical manifold resonance engines, a zero-copy optical backplane, and heterogeneous hardware coprocessors into a single cohesive organism, TorusOS redefines how modern high-performance and AI-driven workloads interact with silicon.
+**TorusOS** breaks away from this legacy model. It is designed from the bare metal up as a **deterministic, spatial, and computing architecture**. By uniting low-level kernel primitives, mathematical manifold resonance engines, a zero-copy optical backplane, and heterogeneous hardware coprocessors into a single cohesive organism, TorusOS redefines how modern high-performance and AI-driven workloads interact with silicon.
 
 ---
 
@@ -25,7 +25,7 @@ To understand why TorusOS represents a fundamental shift in computing, it is nec
 * *TorusOS:* Employs a deterministic opcode dispatcher and formal method verification (such as frequency manifold resonance and Jacobian stability invariants) to ensure execution states are mathematically provable and bounded down to the clock cycle.
 
 
-* **General-Purpose Bloat vs. Vertical Sovereign Convergence:**
+* **General-Purpose Bloat vs. Vertical Convergence:**
 * *Legacy OS:* Acts as a heavy middleman between applications and hardware, requiring complex drivers, virtualization layers, and translation stacks.
 * *TorusOS:* Operates as a unified vertical stack where the programming model, kernel execution lanes, spatial user interface, and coprocessor silicon speak the exact same native dialect.
 
@@ -61,7 +61,7 @@ TorusOS is structured across a rigorous tiered framework that governs everything
 
 ---
 
-## 4. The Sovereign Hardware Co-Processing Matrix
+## 4. The Hardware Co-Processing Matrix
 
 TorusOS achieves true hardware unification by directly integrating a heterogeneous silicon quad through a high-speed communication fabric:
 
@@ -92,7 +92,7 @@ TorusOS achieves true hardware unification by directly integrating a heterogeneo
 
 **Component:** Tier 6 Spatial Compositor (`spatial_compositor.c` / `spatial_compositor.h`)
 
-**Status:** Production Release / Sovereign Convergence Stage M18
+**Status:** Production Release / Convergence Stage M18
 
 ---
 
