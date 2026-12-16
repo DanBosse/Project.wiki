@@ -182,7 +182,7 @@ Concurrently, the entire codebase has achieved a **100% warning-free compilation
 *Status: **COMPLETE***
 
 * **M7 Aura AI Core**: Universal inference pipeline and semantic density tracking.
-* **M8 Sovereign Office**: Layout engine and document productivity suite.
+* **M8 Office**: Layout engine and document productivity suite.
 * **M9 AuraCad & M10 AuraSpring**: Parametric CAD, FEA structural tensor compilation, and multi-body physics simulation workspace.
 * **M11 VideoStudio, M12 AudioStudio, M13 GraphicsStudio**: Multi-cam NLE buffer management, spatial Ambisonics DAW, and vector/raster asset rendering pipelines.
 
@@ -284,7 +284,7 @@ The roadmap spans 19 key milestones (M0–M18) across 4 execution phases. Due to
 | ID | Milestone Name | Key Objective | Deliverables | Status |
 | --- | --- | --- | --- | --- |
 | **M7** | Aura AI Core | Neural assistant & transformer backend | Universal inference pipeline, semantic density tracking | **COMPLETE** |
-| **M8** | Sovereign Office | Typography & document suite | Layout engine, text processor, document productivity | **COMPLETE** |
+| **M8** | Office | Typography & document suite | Layout engine, text processor, document productivity | **COMPLETE** |
 | **M9** | AuraCad | Parametric CAD & FEA suite | Structural tensor compilation, physics/stress benchmarks | **COMPLETE** |
 | **M10** | AuraSpring | Physics simulation workspace | Multi-body dynamics, spatial force field engine | **COMPLETE** |
 | **M11** | VideoStudio NLE | Multi-cam video editing suite | Timeline buffer management, zero-copy video decode | **COMPLETE** |
@@ -303,14 +303,14 @@ The roadmap spans 19 key milestones (M0–M18) across 4 execution phases. Due to
 | **M15** | AuraPU Matrix Core | 1024-core Tensor NPU integration | Universal neural tensor routing, gradient synchronization | **COMPLETE** |
 | **M16** | AuraDPU Fabric | PCIe Gen6 & NVMe offload | Zero-copy stream router, asset streaming acceleration | **COMPLETE** |
 | **M17** | AuraVPU GPU Coprocessor | Ray tracing & video encode | Real-time 8K spatial canvas rasterization | **COMPLETE** |
-| **M18** | Sovereign Convergence | Full-stack hardware unification | AuraLink optical backplane, end-to-end OS mastery | **IN PROGRESS** |
+| **M18** | Convergence | Full-stack hardware unification | AuraLink optical backplane, end-to-end OS mastery | **IN PROGRESS** |
 
 ---
 
 ### Active Risk Assessment & Next Steps
 
 > [!NOTE]
-> **Current Operational Focus:** Finalizing **M18 (Sovereign Convergence)** by optimizing inter-subsystem data pipes across the AuraLink backplane and hardening the Ring 0 execution sandbox under heavy multi-studio stress tests.
+> **Current Operational Focus:** Finalizing **M18 (Convergence)** by optimizing inter-subsystem data pipes across the AuraLink backplane and hardening the Ring 0 execution sandbox under heavy multi-studio stress tests.
 
 * **Key Engineering Challenge:** Ensuring absolute zero latency and zero CPU overhead when orchestrating simultaneous high-bandwidth data flows across the AuraPU (tensor), AuraDPU (NVMe/fabric), and AuraVPU (ray tracing) coprocessors.
 * **Immediate Milestone:** Conduct deep concurrency stress testing of the master macro pipeline (`pipeline_full`) while running live telemetry diagnostics (`telemetry`) to sign off on final production readiness.
