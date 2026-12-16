@@ -500,7 +500,7 @@ Writing to 'stdio:torus-aura-master.iso' completed successfully.
         TorusOS Master ISO & Kernel Built Successfully!
 [=========================================================]
 
-[TorusOS] Sovereign Kernel Booted Successfully! Type 'help' for options:
+[TorusOS] Kernel Booted Successfully! Type 'help' for options:
 > help
 [TorusOS Help System - Complete Subsystem Suite]
 
