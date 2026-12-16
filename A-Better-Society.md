@@ -324,7 +324,7 @@ A counting note: V5 describes “12 Peaks” and “11 Anchors” in some passag
 
 ## 5  Worked application — society: how the Commonwealth runs
 
-Sections 5 to 7 work one application through in full: the framework pointed at a society. The same Tensors, Truces, and workflow apply to other territories; what changes is the data collected and the decisions gated. Day-to-day operation of the Commonwealth rests on three structural realities: Free State ideology (non-coercive human flourishing), Law (the auditable constitutional code), and the Person (the sovereign individual whose flourishing is the sole justification for governance). Four pillars carry the load:
+Sections 5 to 7 work one application through in full: the framework pointed at a society. The same Tensors, Truces, and workflow apply to other territories; what changes is the data collected and the decisions gated. Day-to-day operation of the Commonwealth rests on three structural realities: Free State ideology (non-coercive human flourishing), Law (the auditable constitutional code), and the Person (the individual whose flourishing is the sole justification for governance). Four pillars carry the load:
 
 | Pillar | Function | Scope and boundaries |
 |---|---|---|
