@@ -66,10 +66,10 @@ M3 | PhaseCore Engine | 🟡 Finalizing | 90%
 * **M5: Graphics Foundation** — `20%` (Framebuffer rendering, 2D primitives)
 * **M6: StudioLens Desktop** — `15%` (Window management, spatial workspace layout)
 
-### Phase 3: Application Ecosystem & AI (Objective: Sovereign Workstation Suite)
+### Phase 3: Application Ecosystem & AI (Objective: Workstation Suite)
 
 * **M7: Aura AI Core** (Local inference & system intelligence) — `10%`
-* **M8: Sovereign Office** (Office, comms, telemetry) — `10%`
+* **M8: Office** (Office, comms, mail) — `10%`
 * **M9–M13: Creative & Engineering Suites** (AuraCad, PhysicsLab, Graphics Studio, Audio Studio, Video Studio) — `10%` *(Early skeleton implementations active)*
 
 ### Phase 4: Hardware, Security & Convergence (Objective: Bare-Metal & SOT-MRAM Integration)
@@ -78,7 +78,7 @@ M3 | PhaseCore Engine | 🟡 Finalizing | 90%
 * **M15: Security Framework** (Sandboxing, code signing, permissions) — `5%`
 * **M16: AuraLink Protocol** (Cross-app messaging & shared telemetry) — `0%`
 * **M17: SOT-MRAM Platform** (Persistent state & instant resume architecture) — `10%` *(Experimental stubbing active)*
-* **M18: Sovereign Convergence** (Full stack integration across all 6 tiers) — `0%`
+* **M18: Convergence** (Full stack integration across all 6 tiers) — `0%`
 
 ---
 
