@@ -1,18 +1,17 @@
-
 # TorusSM: State Machine
 
 > **[A Better Society](https://github.com/DanBosse/Project/wiki/A-Better-Society)** — an example of what the AI can do, and where its author wants to take it: the AI and workflow framework (map everything out · keep track of everything · evaluate · debate) that runs on the TorusSM / AuraAI state machine described in this wiki.
 
 ## Overview
 
-**TorusOS** is an advanced, high-performance, higher-half x86_64 operating system built around a modular 6-Tier Sovereign Convergence Stack. Featuring a custom kernel architecture, Limine boot integration, real-time hardware acceleration, physics-based motion engines, wide-gamut cinematic color pipelines, and dedicated studio productivity applications, TorusOS unifies high-performance computing with an immersive spatial user experience.
+**TorusOS** is an advanced, high-performance, higher-half x86_64 operating system built around a modular 6-Tier Convergence Stack. Featuring a custom kernel architecture, Limine boot integration, real-time hardware acceleration, physics-based motion engines, wide-gamut cinematic color pipelines, and dedicated studio productivity applications, TorusOS unifies high-performance computing with an immersive spatial user experience.
 
 ---
 
 ## Core Architecture & Subsystems
 
 * **Higher-Half Kernel & Boot**: Executes in higher-half canonical space (`x86_64`), managed by robust GDT/IDT structures and a custom VGA text-mode console.
-* **PhaseCore Execution Engine**: Provides a deterministic lower-level instruction and opcode dispatch runtime built to enforce sovereign boundaries.
+* **PhaseCore Execution Engine**: Provides a deterministic lower-level instruction and opcode dispatch runtime built to enforce boundaries.
 * **AuraScript Compiler**: Features an Omni-Edition front-end multi-paradigm parser and cascade layer designed for secure execution profiling.
 * **Memory & Storage Subsystems**:
 * **SOT-MRAM**: Spin-Orbit Torque MRAM simulation supporting zero-latency write/read operations ($t_{write} \approx 0.1ns$, $t_{read} \approx 0.1ns$).
@@ -27,8 +26,8 @@
 
 TorusOS features deeply embedded, native applications designed for development, creative engineering, and media production:
 
-* **Sovereign Office (`office`, `officecomms`, `officetelemetry`)**: A native document productivity suite providing word processing, spreadsheets, and presentations with absolute data sovereignty.
-* **Aura AI (`aura`)**: Ring 0 Sovereign Intelligence Core and neural reasoning engine connected directly to the hardware backplane.
+* **Office (`office`, `officecomms`, `officetelemetry`)**: A native document productivity suite providing word processing, spreadsheets, and presentations with absolute data sovereignty.
+* **Aura AI (`aura`)**: Ring 0 Intelligence Core and neural reasoning engine connected directly to the hardware backplane.
 * **AuraCad (`auracad`)**: Parametric CAD and physics-inspired engineering workspace featuring vector geometry, spatial constraints, and simulation telemetry.
 * **PhysicsLab (`physicslab`)**: Physics simulation workspace driven by mass, stiffness, and damping constants to model physical properties and kinematics.
 * **StudioLens Multimedia Suites**:
