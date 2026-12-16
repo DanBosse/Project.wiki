@@ -1,6 +1,6 @@
- Welcome to TorusOS (x86)
+ Welcome to TorusSM state machine (x86)
 This is a Hobbiest Milestone. 
-Next is an Independent OS
+Next is an Independent State Machine
 ========================================
 Subsystems: VMM, TarFS, Heap, IPC, Tasks initialized.
 Type 'help' to begin.
