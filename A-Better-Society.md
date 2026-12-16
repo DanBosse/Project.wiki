@@ -264,7 +264,7 @@ The Truces fall into four phases, each mapped to a layer of the Vector Quantum M
 | Truce / Freedom | Guarantee and scope | VQM layer |
 |---|---|---|
 | 16. Human | Universal, non-forfeitable recognition of human consciousness as an absolute, inviolable end in itself. | Interface Matrix (Layer 16) |
-| 17. Commonwealth | Direct individual co-ownership and dividend rights in all Sovereign territory, resources, and passive capital returns. | Interface Matrix (Layer 17) |
+| 17. Commonwealth | Direct individual co-ownership and dividend rights in all territory, resources, and passive capital returns. | Interface Matrix (Layer 17) |
 | 18. Trust | Constitutional obligation requiring public officials to be democratically elected, serve strictly one term per office not to exceed five (5) years, and act as transparent, strictly auditable fiduciaries. | Interface Matrix (Layer 18) |
 | 19. Subjective State | Sanctuary for emotional expression, philosophical exploration, cultural arts, peaceful assembly, voluntary association, and uncensored press and media. | Interface Matrix (Layer 19) |
 | 20. Security | Structural immunity from physical predation, foreign invasion, corporate coercion, and internal systemic violence. | Interface Matrix (Layer 20) |
