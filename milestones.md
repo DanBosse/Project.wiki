@@ -150,7 +150,7 @@ Platform Readiness Overview
 
 Following a high-velocity engineering sprint, TorusOS has successfully crossed a major architectural threshold: transitioning from a text-based CLI environment into a fully operational, high-resolution windowed graphical desktop. With the implementation of bootloader-provided Linear Framebuffer (LFB) handover via Multiboot graphics headers and real-time spatial compositor integration, the platform's graphical subsystem is now actively rendering at 1024x768x32 resolution.
 
-Concurrently, the entire codebase has achieved a **100% warning-free compilation state**, backed by secure local snapshot backups and full synchronization to GitHub. Overall platform readiness continues to accelerate toward the completion of **M18 (Sovereign Convergence)**.
+Concurrently, the entire codebase has achieved a **100% warning-free compilation state**, backed by secure local snapshot backups and full synchronization to GitHub. Overall platform readiness continues to accelerate toward the completion of **M18 (Convergence)**.
 
 ---
 
@@ -238,7 +238,7 @@ Concurrently, the entire codebase has achieved a **100% warning-free compilation
 
 ### Executive Summary
 
-Following recent high-velocity engineering sprints, TorusOS has successfully bridged foundational kernel architecture straight through to advanced **Ring 0 Hardware Coprocessor Integration**. With the complete silicon quad (**CPU + AuraPU NPU + AuraDPU Fabric + AuraVPU GPU**) now fully online and interlinked via the **AuraLink** zero-copy backplane, the platform has entered an advanced state of **Sovereign Convergence**.
+Following recent high-velocity engineering sprints, TorusOS has successfully bridged foundational kernel architecture straight through to advanced **Ring 0 Hardware Coprocessor Integration**. With the complete silicon quad (**CPU + AuraPU NPU + AuraDPU Fabric + AuraVPU GPU**) now fully online and interlinked via the **AuraLink** zero-copy backplane, the platform has entered an advanced state of **Convergence**.
 
 The roadmap spans 19 key milestones (M0–M18) across 4 execution phases. Due to recent parallel subsystem integration, overall platform readiness has surged well beyond initial baseline projections.
 
