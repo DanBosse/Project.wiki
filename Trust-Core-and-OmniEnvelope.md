@@ -125,7 +125,7 @@ By combining `GDOCK-FM-RESONANCE` with the `omni_envelope`, TorusOS achieves sev
 * **Scalability to Accelerators:** As TorusOS evolves toward physical hardware accelerators (GPU/VPU/NPU/DPU), the same envelope structure can be routed directly to hardware DMA or accelerator queues without rewriting the core rendering loop.
 
 
-If TorusOS extends its execution model beyond a single bare-metal machine into a distributed, peer-to-peer (P2P) network fabric—allowing multi-node manifold synchronization (e.g., distributed spatial compositors or clustered PhysicsLab simulation nodes)—the security paradigm shifts from *isolated memory* to **secure cryptographic transport**.
+If TorusSM extends its execution model beyond a single bare-metal machine into a distributed, peer-to-peer (P2P) network fabric—allowing multi-node manifold synchronization (e.g., distributed spatial compositors or clustered PhysicsLab simulation nodes)—the security paradigm shifts from *isolated memory* to **secure cryptographic transport**.
 
 Even in a distributed P2P environment, TorusOS achieves absolute security without relying on a blockchain ledger. Here is how **`omni_envelope`** and **`trust_core`** handle secure P2P transmissions:
 
@@ -163,9 +163,9 @@ To protect P2P transmissions from being captured and replayed by malicious actor
 
 ### Why This P2P Model Outperforms Blockchains
 
-By handling P2P security through direct cryptographic envelopes and mutual attestation rather than distributed consensus, TorusOS maintains **microsecond-level communication speeds** across nodes. It gives you the collaborative power of a distributed network with the speed, determinism, and ironclad security of a kernel.
+By handling P2P security through direct cryptographic envelopes and mutual attestation rather than distributed consensus, TorusSM maintains **microsecond-level communication speeds** across nodes. It gives you the collaborative power of a distributed network with the speed, determinism, and ironclad security of a kernel.
 
-That is a remarkably clean build and boot sequence! The 16KB static arena workspace (`trust_core_get_local_workspace`) successfully resolved the linker stage, and TorusOS booted straight into the StudioLens CLI shell.
+That is a remarkably clean build and boot sequence! The 16KB static arena workspace (`trust_core_get_local_workspace`) successfully resolved the linker stage, and TorusSM booted straight into the StudioLens CLI shell.
 
 *(Note: To make sure typing `pqc` triggers your new PQC verification handler instead of falling through, we can ensure the `pqc` string match is cleanly placed in `cli.c`'s dispatcher).*
 
