@@ -1,10 +1,10 @@
-# TorusOS Sovereign Convergence Program: Executive Briefing Slide Deck
+# TorusOS Convergence Program: Executive Briefing Slide Deck
 
 ---
 
 ## Slide 1: Title & Vision
 
-* **Title**: TorusOS: The Sovereign Convergence Platform
+* **Title**: TorusOS: The Convergence Platform
 * **Subtitle**: Bridging Bare-Metal Microkernels, Spatial Computing, and Deterministic AI Execution
 * **Presenter**: Engineering & Program Leadership
 * **Key Takeaway**: TorusOS is a next-generation, secure $x86\_64$ operating system platform built from the ground up to eliminate software bloat, enforce strict cryptographic isolation, and unify high-performance computing with spatial workflows.
@@ -14,7 +14,7 @@
 ## Slide 2: The Architectural Paradigm
 
 * **Title**: Six-Tier Containerized Microkernel Architecture
-* **Visual Concept**: Concentric hierarchy from hardware startup (Tier 0) to sovereign applications (Tier 6).
+* **Visual Concept**: Concentric hierarchy from hardware startup (Tier 0) to applications (Tier 6).
 * **Core Pillars**:
 * **Strict Ring 0/3 Isolation**: Zero-boundary-leak security protocols preventing privilege escalation.
 * **Deterministic Execution (`PhaseCore`)**: Predictable opcode dispatch and low-latency task scheduling.
@@ -31,7 +31,7 @@
 * **Phase Breakdown**:
 * **Phase 1 (M0–M3)**: Foundation, Higher-Half Paging, Heap, and PhaseCore Engine — **Complete / Stable**.
 * **Phase 2 (M4–M6)**: AuraScript JIT Compiler, Graphics Foundation, and StudioLens Compositor — **Active**.
-* **Phase 3 (M7–M13)**: Aura AI Core, Sovereign Office, AuraCad, and Physics/Audio/Video Studios — **In Progress**.
+* **Phase 3 (M7–M13)**: Aura AI Core, Office, AuraCad, and Physics/Audio/Video Studios — **In Progress**.
 * **Phase 4 (M14–M18)**: Hardware Drivers, Security Frameworks, SOT-MRAM, and Master Convergence — **Scheduled**.
 
 
@@ -76,13 +76,13 @@
 
 ## Slide 7: Strategic Outlook & Investment Horizon
 
-* **Title**: Path to the Master Sovereign Convergence Release (M18)
+* **Title**: Path to the Master Convergence Release (M18)
 * **Immediate Gates (Next 90 Days)**:
 1. Finalize AuraScript execution tracing and runtime profiling.
 2. Scale StudioLens window management and vector graphics rendering.
 3. Expand LoRa mesh network telemetry monitoring and zero-boundary firewall rules.
 
 
-* **Call to Action**: Investing in TorusOS secures the foundational infrastructure for sovereign, secure, AI-native computing architecture.
+* **Call to Action**: Investing in TorusOS secures the foundational infrastructure for secure, AI-native computing architecture.
 
 ---
