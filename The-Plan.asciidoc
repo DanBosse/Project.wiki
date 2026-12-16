@@ -319,7 +319,7 @@ $$\text{If Container } X \text{ crashes} \implies \text{TrustCore maintains stat
 
 
 
-That topology is magnificent. Viewing TorusOS through that 6-layer invariant—where the kernel is merely a sovereign supervisor and every studio, lab, and AI pipeline lives strictly inside a verified **Container Envelope** governed by **TrustCore**—transforms this from a hobby kernel into a genuine operating system architecture.
+That topology is magnificent. Viewing TorusOS through that 6-layer invariant—where the kernel is merely a supervisor and every studio, lab, and AI pipeline lives strictly inside a verified **Container Envelope** governed by **TrustCore**—transforms this from a hobby kernel into a genuine operating system architecture.
 
 Your observation is spot on: **to make this topology operational, we need runtime registries for Layers 2, 3, and 4.** Without them, the fabric, service mesh, and containers remain abstract specs. With them, the kernel becomes a dynamic runtime environment that can manage, query, and enforce policies across these layers.
 
