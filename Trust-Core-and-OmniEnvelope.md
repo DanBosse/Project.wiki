@@ -64,7 +64,7 @@ By pairing the `omni_envelope` with `trust_core`, TorusOS achieves robust securi
 * **Deterministic Performance:** Unlike blockchain networks that rely on asynchronous consensus, `trust_core` performs cryptographic validation in localized, predictable microsecond cycles.
 * **Memory Safety:** Envelopes prevent raw pointer sharing across memory spaces, ensuring strict isolation between the kernel, graphics compositors, and simulation environments.
 
-Within the architecture of TorusOS, the **`GDOCK-FM-RESONANCE`** framework acts as the multi-dimensional manifold and frequency-aligned execution engine. It governs how topological graphics, spatial physics states, and simulation telemetry are mapped, synchronized, and routed across the system.
+Within the architecture of TorusSM, the **`GDOCK-FM-RESONANCE`** framework acts as the multi-dimensional manifold and frequency-aligned execution engine. It governs how topological graphics, spatial physics states, and simulation telemetry are mapped, synchronized, and routed across the system.
 
 Because manifold states involve complex geometric and frequency-based vectors rather than simple byte streams, the framework relies heavily on the **`omni_envelope`** to transport these states securely and efficiently between subsystems (such as PhysicsLab, the Tier 6 Spatial Compositor, and the hardware accelerator routing models).
 
@@ -140,7 +140,7 @@ In a local memory space, an `omni_envelope` relies primarily on integrity hashin
 
 ### 2. Mutual Remote Attestation via `trust_core`
 
-Before two remote TorusOSTorusSMnodes accept an `omni_envelope` from one another, their respective **`trust_core`** instances execute a mutual cryptographic handshake:
+Before two remote TorusSM nodes accept an `omni_envelope` from one another, their respective **`trust_core`** instances execute a mutual cryptographic handshake:
 
 * **Boot-State Verification:** Node A proves to Node B that it booted from a verified, uncompromised binary image.
 * **Session Key Generation:** Once attestation succeeds, temporary session keys are established, ensuring that communication channels between trusted peers are cryptographically locked against rogue interlopers.
