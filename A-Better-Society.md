@@ -42,7 +42,7 @@ Every AI workflow rests on a picture of what a person is and what reality is, wh
 
 ### 1.1  The identity of the person
 
-A person is a individual whose full realization — the author calls it Coherence — comes when four qualities converge:
+A person is an individual whose full realization — the author calls it Coherence — comes when four qualities converge:
 
 > **Coherence = Wisdom + Beauty + Unity = Success.** Read plainly: clear seeing, harmonious proportion, and shared purpose, together, produce real accomplishment.
 
@@ -243,7 +243,7 @@ The Truces fall into four phases, each mapped to a layer of the Vector Quantum M
 | 3. Temporal | Inviolable ownership of one's operational lifespan, personal time allocation, and scheduling continuity. | Source Pillars (Layer 3) |
 | 4. Natural | Unrestricted mobility—including the right to enter, remain in, and leave the Commonwealth without exile, as well as inter-regional residence, physical locomotion, and access to unpolluted nature and ecological sustenance. | Source Pillars (Layer 4) |
 | 5. Cognitive | Absolute sanctuary of private thought, internal neuro-processing, spiritual introspection, and unexpressed belief. | Source Pillars (Layer 5) |
-| 6. Boundary | The sovereign power to set personal spatial, informational, bodily, and private domestic perimeters. | Source Pillars (Layer 6) |
+| 6. Boundary | The power to set personal spatial, informational, bodily, and private domestic perimeters. | Source Pillars (Layer 6) |
 | 7. Procurement | Unobstructed right to acquire fundamental shelter, nourishment, life tools, and material sustenance without artificial gatekeeping. | Source Pillars (Layer 7) |
 | 8. Resolve | The right to formulate and execute personal life goals free from preemptive state paternalism. | Source Pillars (Layer 8) |
 
