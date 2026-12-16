@@ -27,7 +27,7 @@
   - Functions/Methods: Reusable blocks (e.g., manifold.evaluate).
   - Modules: Collections of related spatial layout code and widgets.
   - Libraries: Reusable code packages linked at compile time.
-  - Frameworks: TorusOS structures (Spatial Shell, Compositor, NPU).
+  - Frameworks: TorusSM structures (Spatial Shell, Compositor, NPU).
 
 [6. SYMBOLIC MATH & SPRING PHYSICS]
   - Symbolic Math: Geometric evaluation over integer/floating manifolds.
@@ -38,7 +38,7 @@
   - User Shell: Restricted IPC command line interface running in Ring 3.
   - Container Bridge: Twin-Prime zero-copy shared memory channels to Ring 0.
 
-[8. TORUSOS COMMAND REGISTRY & KERNEL BINDINGS]
+[8. TORUSSM COMMAND REGISTRY & KERNEL BINDINGS]
   - aurascript: Compile default kernel.as source file.
   - aurascript_dump: Stream full language specification from Ring 0.
   - sandbox / container: Spawn and manage Ring 3 user-space shells.
