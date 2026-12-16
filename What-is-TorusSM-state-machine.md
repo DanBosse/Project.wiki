@@ -164,7 +164,7 @@ void spatial_compositor_init(uint32_t *fb, uint32_t width, uint32_t height, uint
 
 ## 4. Default Subsystem Window Registry
 
-Upon initialization, the compositor instantiates 5 foundational subsystem windows corresponding to the TorusOS hardware and runtime architecture:
+Upon initialization, the compositor instantiates 5 foundational subsystem windows corresponding to the TorusSM hardware and runtime architecture:
 
 1. **SOT-MRAM Arrays (`id: 1`)**: Displays spin-orbit torque magnetic RAM memory telemetry.
 2. **Twin-Prime Memory (`id: 2`)**: Monitors deterministic twin-prime allocator pools.
