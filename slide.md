@@ -1,13 +1,13 @@
-# TorusOS Convergence Program: Executive Briefing Slide Deck
+# TorusSM state machine Convergence Program: Executive Briefing Slide Deck
 
 ---
 
 ## Slide 1: Title & Vision
 
-* **Title**: TorusOS: The Convergence Platform
+* **Title**: TorusSM state machine: The Convergence Platform
 * **Subtitle**: Bridging Bare-Metal Microkernels, Spatial Computing, and Deterministic AI Execution
 * **Presenter**: Engineering & Program Leadership
-* **Key Takeaway**: TorusOS is a next-generation, secure $x86\_64$ operating system platform built from the ground up to eliminate software bloat, enforce strict cryptographic isolation, and unify high-performance computing with spatial workflows.
+* **Key Takeaway**: TorusSM is a next-generation, secure $x86\_64$ state machine platform built from the ground up to eliminate software bloat, enforce strict cryptographic isolation, and unify high-performance computing with spatial workflows.
 
 ---
 
@@ -83,6 +83,6 @@
 3. Expand LoRa mesh network telemetry monitoring and zero-boundary firewall rules.
 
 
-* **Call to Action**: Investing in TorusOS secures the foundational infrastructure for secure, AI-native computing architecture.
+* **Call to Action**: Investing in TorusSM secures the foundational infrastructure for secure, AI-native computing architecture.
 
 ---
