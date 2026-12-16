@@ -38,11 +38,11 @@ In one sentence. A Better Society is the operating discipline by which an AI map
 
 ## 1  Foundations: the person, reality, and values
 
-Every AI workflow rests on a picture of what a person is and what reality is, whether it states one or not. This framework makes that picture explicit, so that later data, evaluations, and decisions can be checked against it. Its central claim is that personal autonomy and collective stability are not enemies: properly arranged, each strengthens the other.
+Every AI workflow rests on a picture of what a person is and what reality is, whether it states one or not. This framework makes that picture explicit, so that later data, evaluations, and decisions can be against it. Its central claim is that personal autonomy and collective stability are not enemies: properly arranged, each strengthens the other.
 
 ### 1.1  The identity of the person
 
-A person is a sovereign individual whose full realization — the author calls it Coherence — comes when four qualities converge:
+A person is a individual whose full realization — the author calls it Coherence — comes when four qualities converge:
 
 > **Coherence = Wisdom + Beauty + Unity = Success.** Read plainly: clear seeing, harmonious proportion, and shared purpose, together, produce real accomplishment.
 
