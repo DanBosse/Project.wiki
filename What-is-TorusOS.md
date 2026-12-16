@@ -1,10 +1,10 @@
-# TorusOS: Sovereign Convergence and Spatial Determinism
+# TorusOS: Convergence and Spatial Determinism
 
 ## Comprehensive Technical & Architectural Report
 
 **System Target:** Full-Stack Deterministic Operating System Architecture (Tiers 0–6)
 
-**Current Milestone Status:** M18 Sovereign Convergence (Active Implementation Phase)
+**Current Milestone Status:** M18 Convergence (Active Implementation Phase)
 
 ---
 
@@ -74,7 +74,7 @@ TorusOS achieves true hardware unification by directly integrating a heterogeneo
 
 ## 5. Current Implementation Status & Roadmap Progress
 
-* **Overall Readiness:** $\sim 78\%$ Core Platform Readiness (Approaching M18 Sovereign Convergence).
+* **Overall Readiness:** $\sim 78\%$ Core Platform Readiness (Approaching M18 Convergence).
 * **Recent Engineering Milestones:**
 * Successful LFB graphics handover and live activation of the 5-window spatial compositor in QEMU.
 * Achieved a 100% warning-free compilation state across all core kernel C files.
