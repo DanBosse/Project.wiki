@@ -2,6 +2,8 @@
 
 > **[A Better Society](https://github.com/DanBosse/Project/wiki/A-Better-Society)** — an example of what the AI can do, and where its author wants to take it: the AI and workflow framework (map everything out · keep track of everything · evaluate · debate) that runs on the TorusSM / AuraAI state machine described in this wiki.
 
+> **Naming note:** ~~Sovereign~~ is being deleted from the system, as it has been from the wiki information. Remaining occurrences in the code are legacy naming awaiting removal. "Sovereignty" is a separate word and stays.
+
 ## Overview
 
 **TorusSM** is an advanced, high-performance, higher-half x86_64 state machine built around a modular 6-Tier Convergence Stack. Featuring a custom kernel architecture, Limine boot integration, real-time hardware acceleration, physics-based motion engines, wide-gamut cinematic color pipelines, and dedicated studio productivity applications, TorusSM unifies high-performance computing with an immersive spatial user experience.
